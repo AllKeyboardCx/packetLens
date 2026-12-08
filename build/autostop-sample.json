@@ -1,0 +1,14 @@
+{
+  "tool": "PacketLens",
+  "version": "1.1",
+  "mode": "live",
+  "adapter": "WLAN",
+  "kernel_filter": "",
+  "duration_seconds": 60.047,
+  "packets": 10135,
+  "bytes": 4298178,
+  "direction": { "up_bytes": 3102929, "down_bytes": 1195249 },
+  "protocols": { "tcp": 9530, "udp": 176, "other": 396 },
+  "top_apps": [{ "name": "未归属进程", "packets": 8946, "bytes": 3951079 }, { "name": "msedge.exe", "packets": 388, "bytes": 260501 }, { "name": "taskhostw.exe", "packets": 40, "bytes": 4140 }, { "name": "SogouCloud.exe", "packets": 6, "bytes": 584 }, { "name": "DeepSeek Harness.exe", "packets": 2, "bytes": 121 }],
+  "top_sessions": [{ "a": "172.21.47.27:11944", "b": "172.67.182.238:443", "protocol": "TCP", "packets": 8545, "bytes": 3717880 }, { "a": "172.21.47.27:38334", "b": "222.200.254.41:443", "protocol": "TCP", "packets": 210, "bytes": 190941 }, { "a": "172.21.47.27:21848", "b": "222.200.254.169:443", "protocol": "TCP", "packets": 33, "bytes": 36641 }, { "a": "121.18.181.18:443", "b": "172.21.47.27:12473", "protocol": "TCP", "packets": 39, "bytes": 27804 }, { "a": "121.18.181.18:443", "b": "172.21.47.27:12476", "protocol": "TCP", "packets": 34, "bytes": 27526 }, { "a": "121.194.11.73:443", "b": "172.21.47.27:64618", "protocol": "TCP", "packets": 26, "bytes": 11411 }, { "a": "121.18.181.18:443", "b": "172.21.47.27:12482", "protocol": "TCP", "packets": 24, "bytes": 10774 }, { "a": "121.18.181.18:443", "b": "172.21.47.27:64623", "protocol": "TCP", "packets": 23, "bytes": 10724 }, { "a": "121.18.181.18:443", "b": "172.21.47.27:64619", "protocol": "TCP", "packets": 23, "bytes": 10695 }, { "a": "121.18.181.18:443", "b": "172.21.47.27:64627", "protocol": "TCP", "packets": 19, "bytes": 10501 }]
+}

@@ -1,0 +1,1270 @@
+17:38:19.654 [ 7740] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+17:38:20.043 [ 7740] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+17:38:20.226 [ 7740] start: mode=pcap adapter=WLAN
+17:38:24.519 [ 7740] main: click dip=(367,36) id=4
+17:38:24.520 [ 7740] history: create start
+17:38:24.622 [ 7740] history: window opened
+17:38:30.880 [ 7740] stats: up=35213 B/s down=37492 B/s frames=1333 proto=798/59/0
+17:38:34.461 [ 7740] history: filter applied ->  + std::wstring(buffer) + L matched=1284 stored=1304
+17:38:35.237 [ 7740] history: filter applied ->  + std::wstring(buffer) + L matched=10 stored=1306
+17:38:35.607 [ 7740] history: filter applied ->  + std::wstring(buffer) + L matched=0 stored=1306
+17:38:35.966 [ 7740] history: filter applied ->  + std::wstring(buffer) + L matched=1306 stored=1306
+17:38:41.652 [ 7740] stats: up=3352 B/s down=45629 B/s frames=3887 proto=2960/100/0
+17:38:51.652 [ 7740] stats: up=1380913 B/s down=42254 B/s frames=7727 proto=6440/147/0
+17:39:01.684 [ 7740] stats: up=3402 B/s down=60709 B/s frames=11392 proto=9310/205/0
+17:39:11.862 [ 7740] stats: up=2216 B/s down=30392 B/s frames=14647 proto=12151/263/0
+17:39:22.924 [ 7740] stats: up=3253 B/s down=76632 B/s frames=18147 proto=15004/317/0
+20:57:49.955 [24524] init: adapters=7 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+20:57:50.265 [24524] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+20:57:50.296 [24524] pcap_open_live failed: Error opening adapter: 系统找不到指定的设备。 (20)
+20:57:50.298 [24524] start: mode=counter adapter=WLAN (pcap unavailable: 普通权限无法打开网卡（需管理员权限）)
+20:57:57.454 [24524] main: click dip=(1278,46) id=4
+20:57:57.454 [24524] history: create start
+20:57:57.533 [24524] history: window opened
+20:58:03.238 [24524] history: window closed
+20:58:03.488 [24524] stats: up=3687 B/s down=21315 B/s frames=0 proto=0/0/0
+20:58:04.483 [24524] main: click dip=(1589,92) id=3
+20:58:08.485 [24524] stop
+20:58:08.593 [22188] init: adapters=7 npcap=yes elevated=yes selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+20:58:08.959 [22188] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+20:58:09.091 [22188] start: mode=pcap adapter=WLAN
+20:58:13.899 [22188] main: click dip=(1235,28) id=4
+20:58:13.899 [22188] history: create start
+20:58:14.022 [22188] history: window opened
+20:58:17.427 [22188] history: filter applied ->  + std::wstring(buffer) + L matched=20 stored=482
+20:58:20.048 [22188] stats: up=585 B/s down=2275 B/s frames=595 proto=507/30/0
+20:58:20.633 [22188] history: window closed
+20:58:25.142 [22188] main: click dip=(1079,661) id=-1
+20:58:31.422 [22188] stats: up=89 B/s down=5871 B/s frames=1589 proto=1455/38/0
+20:58:41.431 [22188] stats: up=5647 B/s down=102673 B/s frames=2199 proto=1948/78/20
+20:58:51.448 [22188] stats: up=10237 B/s down=6614 B/s frames=3111 proto=2696/199/20
+20:59:01.449 [22188] stats: up=277 B/s down=1225 B/s frames=3441 proto=3013/207/20
+20:59:11.465 [22188] stats: up=872 B/s down=422 B/s frames=3957 proto=3406/251/22
+20:59:21.496 [22188] stats: up=0 B/s down=0 B/s frames=3990 proto=3432/251/22
+20:59:31.506 [22188] stats: up=0 B/s down=0 B/s frames=4005 proto=3442/251/22
+20:59:41.553 [22188] stats: up=165 B/s down=444 B/s frames=4099 proto=3524/261/22
+20:59:51.574 [22188] stats: up=22 B/s down=25 B/s frames=4353 proto=3649/297/22
+21:00:01.575 [22188] stats: up=71 B/s down=11 B/s frames=4385 proto=3673/297/22
+21:00:11.586 [22188] stats: up=68 B/s down=118 B/s frames=4450 proto=3728/303/22
+21:00:21.631 [22188] stats: up=1243 B/s down=325 B/s frames=4535 proto=3774/313/22
+21:00:31.634 [22188] stats: up=134 B/s down=117 B/s frames=4615 proto=3846/319/22
+21:00:41.677 [22188] stats: up=380 B/s down=617 B/s frames=4682 proto=3907/319/22
+21:00:51.680 [22188] stats: up=195 B/s down=512 B/s frames=4752 proto=3958/324/29
+21:01:01.680 [22188] stats: up=7 B/s down=2 B/s frames=4778 proto=3978/328/29
+21:01:11.721 [22188] stats: up=97 B/s down=39 B/s frames=4795 proto=3993/328/29
+21:01:21.752 [22188] stats: up=86 B/s down=35 B/s frames=4802 proto=3998/328/29
+21:01:31.785 [22188] stats: up=23 B/s down=103 B/s frames=4888 proto=4020/332/29
+21:01:41.806 [22188] stats: up=0 B/s down=101 B/s frames=4904 proto=4036/332/29
+21:01:51.808 [22188] stats: up=8 B/s down=30 B/s frames=5808 proto=4111/344/29
+21:02:01.843 [22188] stats: up=1 B/s down=0 B/s frames=7455 proto=4124/344/29
+21:02:11.845 [22188] stats: up=15 B/s down=35 B/s frames=10567 proto=4159/348/29
+21:02:21.846 [22188] stats: up=2950 B/s down=8833 B/s frames=14400 proto=4363/360/29
+21:02:31.856 [22188] stats: up=5104 B/s down=2995 B/s frames=18890 proto=5153/426/29
+21:02:40.882 [22188] stop
+21:17:34.716 [21208] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:17:34.944 [21208] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:17:35.033 [21208] start: mode=pcap adapter=WLAN
+21:17:39.413 [ 4464] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:17:39.413 [ 4464] file: loading sample.pcap (235 bytes)
+21:17:39.413 [ 4464] file: packets=3 bytes=163 tcp=2 udp=1 other=0 span=0.200s sessions=2
+21:17:39.439 [ 4464] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:17:46.463 [ 4464] main: click dip=(271,35) id=6
+21:17:49.066 [ 4464] main: click dip=(680,96) id=7
+21:17:49.066 [ 4464] file: closed
+21:17:50.163 [ 4464] main: click dip=(707,94) id=3
+21:18:17.116 [14728] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:18:17.116 [14728] file: loading sample.pcap (235 bytes)
+21:18:17.116 [14728] file: packets=3 bytes=163 tcp=2 udp=1 other=0 span=0.200s sessions=2
+21:18:17.293 [14728] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:18:55.894 [ 6528] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:18:55.894 [ 6528] file: loading sample.pcap (235 bytes)
+21:18:55.894 [ 6528] file: packets=3 bytes=163 tcp=2 udp=1 other=0 span=0.200s sessions=2
+21:18:56.078 [ 6528] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:18:57.821 [ 6528] main: click dip=(728,36) id=1
+21:18:57.925 [ 6528] start: mode=pcap adapter=WLAN
+21:18:59.505 [ 6528] main: click dip=(456,238) id=-1
+21:18:59.938 [ 6528] main: click dip=(728,36) id=1
+21:18:59.989 [ 6528] stop
+21:22:40.756 [23412] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:22:40.920 [23412] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:22:41.012 [23412] start: mode=pcap adapter=WLAN
+21:22:51.544 [23412] stats: up=118 B/s down=32 B/s frames=16 proto=6/6/0
+21:23:01.562 [23412] stats: up=3 B/s down=2 B/s frames=290 proto=245/17/0
+21:23:01.995 [23412] main: click dip=(340,140) id=-1
+21:23:11.603 [23412] stats: up=599460 B/s down=32668 B/s frames=3413 proto=3274/31/0
+21:23:21.618 [23412] stats: up=18491 B/s down=59012 B/s frames=7095 proto=6772/53/0
+21:23:31.639 [23412] stats: up=1374 B/s down=3883 B/s frames=10895 proto=10406/72/0
+21:23:41.675 [23412] stats: up=6 B/s down=9 B/s frames=10929 proto=10416/75/0
+21:23:51.694 [23412] stats: up=0 B/s down=0 B/s frames=10945 proto=10422/77/0
+21:26:30.615 [11924] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:26:30.784 [11924] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:26:30.869 [11924] start: mode=pcap adapter=WLAN
+21:26:32.422 [11924] main: click dip=(338,40) id=5
+21:26:32.461 [11924] session: window opened
+21:26:37.732 [11924] main: click dip=(444,54) id=-1
+21:26:38.240 [11924] main: click dip=(432,41) id=4
+21:26:38.240 [11924] history: create start
+21:26:38.288 [11924] history: window opened
+21:26:43.749 [11924] stats: up=98 B/s down=117 B/s frames=43 proto=23/5/0
+21:26:55.526 [11924] stats: up=99 B/s down=0 B/s frames=58 proto=34/6/0
+21:26:57.507 [11924] history: window closed
+21:26:59.187 [11924] main: click dip=(322,38) id=5
+21:26:59.229 [11924] session: window opened
+21:27:07.123 [11924] stats: up=88535 B/s down=251082 B/s frames=2875 proto=2496/299/0
+21:27:17.158 [11924] stats: up=11582 B/s down=181530 B/s frames=3945 proto=3167/619/0
+21:27:27.574 [11924] stats: up=1 B/s down=2 B/s frames=4687 proto=3388/1085/0
+21:27:37.582 [11924] stats: up=11099 B/s down=261869 B/s frames=5330 proto=3965/1124/0
+21:27:50.291 [11924] stats: up=87 B/s down=160 B/s frames=5414 proto=4010/1131/0
+21:28:00.296 [11924] stats: up=90 B/s down=111 B/s frames=5771 proto=4299/1154/0
+21:28:01.222 [11924] main: click dip=(438,45) id=4
+21:28:01.222 [11924] history: create start
+21:28:01.266 [11924] history: window opened
+21:28:02.397 [11924] history: window closed
+21:28:10.889 [11924] stats: up=1041 B/s down=48 B/s frames=6068 proto=4449/1182/10
+21:28:12.326 [11924] main: click dip=(418,33) id=4
+21:28:12.326 [11924] history: create start
+21:28:12.368 [11924] history: window opened
+21:28:17.607 [11924] history: window closed
+21:28:21.475 [11924] main: click dip=(260,422) id=-1
+21:28:21.826 [11924] main: click dip=(193,403) id=-1
+21:28:22.110 [11924] stats: up=386 B/s down=573 B/s frames=6135 proto=4489/1192/10
+21:28:22.210 [11924] main: click dip=(134,408) id=-1
+21:28:32.144 [11924] stats: up=2 B/s down=3 B/s frames=6156 proto=4503/1192/10
+21:28:42.174 [11924] stats: up=8 B/s down=10 B/s frames=6240 proto=4566/1193/10
+21:28:52.198 [11924] stats: up=159111 B/s down=10645 B/s frames=6374 proto=4681/1200/10
+21:29:02.198 [11924] stats: up=4312 B/s down=40714 B/s frames=10006 proto=8191/1221/10
+21:29:12.210 [11924] stats: up=5556 B/s down=39419 B/s frames=13571 proto=11611/1236/10
+21:29:22.242 [11924] stats: up=8907 B/s down=49031 B/s frames=16708 proto=14611/1254/10
+21:29:32.261 [11924] stats: up=128 B/s down=218 B/s frames=18548 proto=16307/1295/10
+21:29:42.274 [11924] stats: up=1479 B/s down=156 B/s frames=18600 proto=16345/1296/10
+21:29:52.318 [11924] stats: up=28060 B/s down=38781 B/s frames=20901 proto=18574/1308/10
+21:30:02.347 [11924] stats: up=1253541 B/s down=38769 B/s frames=24299 proto=21828/1324/10
+21:30:12.368 [11924] stats: up=5519 B/s down=97146 B/s frames=27173 proto=24513/1352/10
+21:30:22.403 [11924] stats: up=4779 B/s down=69595 B/s frames=30585 proto=27716/1366/10
+21:30:32.415 [11924] stats: up=5399 B/s down=72830 B/s frames=34828 proto=31778/1406/10
+21:30:42.447 [11924] stats: up=22070 B/s down=52038 B/s frames=39582 proto=36368/1445/10
+21:30:52.466 [11924] stats: up=3386 B/s down=56918 B/s frames=43825 proto=40466/1470/10
+21:31:02.484 [11924] stats: up=4427 B/s down=44463 B/s frames=47405 proto=43907/1477/10
+21:31:12.532 [11924] stats: up=4462 B/s down=56795 B/s frames=50393 proto=46746/1486/10
+21:36:06.582 [18984] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:36:06.804 [18984] window: dpi=144 clientPx=1220x800 screenPx=2560x1600
+21:36:06.904 [18984] start: mode=pcap adapter=WLAN
+21:36:16.819 [18984] stats: up=27 B/s down=45 B/s frames=71 proto=18/6/0
+21:36:26.854 [18984] stats: up=108 B/s down=275 B/s frames=151 proto=69/11/0
+21:36:36.885 [18984] stats: up=4941 B/s down=43525 B/s frames=3167 proto=2945/27/0
+21:36:46.913 [18984] stats: up=4513 B/s down=57587 B/s frames=6428 proto=6072/46/0
+21:36:56.953 [18984] stats: up=34483 B/s down=42876 B/s frames=8590 proto=8106/60/0
+21:37:07.001 [18984] stats: up=4240 B/s down=54262 B/s frames=11650 proto=11041/73/0
+21:37:17.020 [18984] stats: up=4958 B/s down=81280 B/s frames=14827 proto=14084/95/0
+21:37:27.054 [18984] stats: up=3801 B/s down=40841 B/s frames=18261 proto=17374/114/0
+21:38:05.077 [18964] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:38:05.297 [18964] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:38:05.397 [18964] start: mode=pcap adapter=WLAN
+21:38:15.340 [18964] stats: up=1 B/s down=1 B/s frames=43 proto=10/4/0
+21:38:18.678 [18964] main: click dip=(830,62) id=-1
+21:38:20.691 [18964] main: click dip=(744,62) id=-1
+21:38:25.381 [18964] stats: up=26 B/s down=35 B/s frames=57 proto=21/4/0
+21:38:35.399 [18964] stats: up=4593 B/s down=42725 B/s frames=2613 proto=2477/22/0
+21:38:45.418 [18964] stats: up=3872 B/s down=42324 B/s frames=5707 proto=5426/37/0
+21:38:55.436 [18964] stats: up=4646 B/s down=43801 B/s frames=9029 proto=8537/69/0
+21:39:05.472 [18964] stats: up=4413 B/s down=40082 B/s frames=11914 proto=11228/96/0
+21:39:15.490 [18964] stats: up=24 B/s down=29 B/s frames=13411 proto=12628/106/0
+21:39:25.509 [18964] stats: up=1896 B/s down=25831 B/s frames=15630 proto=14724/122/5
+21:39:29.049 [18964] main: click dip=(744,36) id=5
+21:39:29.095 [18964] session: window opened
+21:39:32.064 [18964] main: click dip=(830,36) id=4
+21:39:32.064 [18964] history: create start
+21:39:32.125 [18964] history: window opened
+21:39:35.544 [18964] stats: up=0 B/s down=0 B/s frames=15724 proto=14736/135/5
+21:39:45.548 [18964] stats: up=16949 B/s down=11497 B/s frames=18354 proto=17205/156/7
+21:39:55.565 [18964] stats: up=123971 B/s down=45768 B/s frames=21996 proto=20690/180/7
+21:40:05.585 [18964] stats: up=7683 B/s down=71688 B/s frames=25096 proto=23588/205/7
+21:40:46.062 [ 7716] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:40:46.284 [ 7716] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:40:46.386 [ 7716] start: mode=pcap adapter=WLAN
+21:40:56.303 [ 7716] stats: up=6 B/s down=7 B/s frames=75 proto=17/14/1
+21:41:04.159 [ 7716] main: click dip=(186,86) id=8
+21:41:05.258 [ 7716] main: click dip=(120,150) id=201
+21:41:05.259 [ 7716] app: filter -> all
+21:41:06.330 [ 7716] stats: up=7 B/s down=12 B/s frames=83 proto=21/14/1
+21:41:10.852 [ 7716] main: click dip=(744,36) id=5
+21:41:10.899 [ 7716] session: window opened
+21:41:13.896 [ 7716] main: click dip=(830,36) id=4
+21:41:13.897 [ 7716] history: create start
+21:41:13.949 [ 7716] history: window opened
+21:41:16.364 [ 7716] stats: up=25 B/s down=47 B/s frames=105 proto=33/18/1
+21:41:26.385 [ 7716] stats: up=4767 B/s down=47770 B/s frames=1818 proto=1642/55/1
+21:41:36.404 [ 7716] stats: up=5809 B/s down=48323 B/s frames=5328 proto=5002/82/1
+21:41:46.420 [ 7716] stats: up=8750 B/s down=30974 B/s frames=8166 proto=7712/96/1
+21:41:56.442 [ 7716] stats: up=6174 B/s down=75069 B/s frames=11733 proto=11133/112/1
+21:42:06.441 [ 7716] stats: up=75549 B/s down=22326 B/s frames=15376 proto=14569/144/1
+21:42:41.714 [19080] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:42:41.934 [19080] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:42:42.035 [19080] start: mode=pcap adapter=WLAN
+21:42:44.833 [19080] procmap: tcp=61 udp=28 conns=42
+21:42:46.700 [19080] procmap: tcp=62 udp=28 conns=43
+21:42:51.829 [19080] procmap: tcp=61 udp=28 conns=42
+21:42:51.962 [19080] stats: up=100 B/s down=0 B/s frames=19 proto=10/0/0
+21:42:52.844 [19080] procmap: tcp=65 udp=28 conns=46
+21:42:53.851 [19080] procmap: tcp=67 udp=30 conns=50
+21:42:54.899 [19080] procmap: tcp=73 udp=28 conns=54
+21:42:55.973 [19080] procmap: tcp=74 udp=28 conns=55
+21:42:57.011 [19080] procmap: tcp=74 udp=28 conns=55
+21:42:58.488 [19080] procmap: tcp=73 udp=28 conns=54
+21:43:01.992 [19080] stats: up=0 B/s down=0 B/s frames=559 proto=270/241/0
+21:43:03.263 [19080] procmap: tcp=72 udp=28 conns=53
+21:43:04.296 [19080] procmap: tcp=73 udp=28 conns=53
+21:43:07.135 [19080] procmap: tcp=80 udp=28 conns=60
+21:43:08.311 [19080] procmap: tcp=81 udp=28 conns=61
+21:43:09.382 [19080] procmap: tcp=80 udp=28 conns=60
+21:43:09.816 [19080] main: click dip=(186,86) id=8
+21:43:12.002 [19080] stats: up=1 B/s down=1 B/s frames=906 proto=509/256/0
+21:43:13.308 [19080] procmap: tcp=80 udp=28 conns=60
+21:43:14.584 [19080] procmap: tcp=79 udp=28 conns=59
+21:43:15.694 [19080] procmap: tcp=79 udp=28 conns=59
+21:43:16.735 [19080] procmap: tcp=79 udp=28 conns=59
+21:43:17.739 [19080] procmap: tcp=79 udp=28 conns=59
+21:43:18.761 [19080] procmap: tcp=79 udp=28 conns=59
+21:43:19.787 [19080] procmap: tcp=78 udp=28 conns=58
+21:43:20.869 [19080] procmap: tcp=76 udp=28 conns=56
+21:43:21.887 [19080] procmap: tcp=77 udp=28 conns=57
+21:43:22.037 [19080] stats: up=24215 B/s down=25144 B/s frames=2830 proto=2336/271/0
+21:43:22.909 [19080] procmap: tcp=75 udp=28 conns=55
+21:43:23.923 [19080] procmap: tcp=71 udp=28 conns=52
+21:43:24.967 [19080] procmap: tcp=73 udp=28 conns=53
+21:43:57.116 [14592] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:43:57.339 [14592] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:43:57.440 [14592] start: mode=pcap adapter=WLAN
+21:43:57.543 [14592] procmap: tcp=71 udp=28 conns=51
+21:43:58.695 [14592] procmap: tcp=71 udp=28 conns=51
+21:44:00.081 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:03.854 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:07.376 [14592] stats: up=0 B/s down=0 B/s frames=70 proto=10/7/0
+21:44:07.911 [14592] procmap: tcp=71 udp=28 conns=50
+21:44:08.979 [14592] procmap: tcp=71 udp=28 conns=50
+21:44:10.064 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:15.192 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:17.411 [14592] stats: up=1 B/s down=1 B/s frames=113 proto=46/7/0
+21:44:19.735 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:21.656 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:22.707 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:24.716 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:25.208 [14592] main: click dip=(186,86) id=8
+21:44:26.804 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:27.456 [14592] stats: up=581 B/s down=231 B/s frames=151 proto=71/8/0
+21:44:28.660 [14592] procmap: tcp=68 udp=28 conns=48
+21:44:29.719 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:30.747 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:31.753 [14592] procmap: tcp=71 udp=28 conns=51
+21:44:32.843 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:33.879 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:34.887 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:35.927 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:36.927 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:37.488 [14592] stats: up=5776 B/s down=52229 B/s frames=2674 proto=2462/28/0
+21:44:37.944 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:39.168 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:40.197 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:41.230 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:42.271 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:43.315 [14592] procmap: tcp=69 udp=28 conns=49
+21:44:44.327 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:45.351 [14592] procmap: tcp=70 udp=28 conns=50
+21:44:46.355 [14592] procmap: tcp=69 udp=28 conns=49
+21:45:19.541 [17832] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:45:19.760 [17832] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:45:19.866 [17832] start: mode=pcap adapter=WLAN
+21:45:20.073 [17832] procmap: tcp=72 udp=28 conns=52 names=14
+21:45:22.393 [17832] procmap: tcp=71 udp=28 conns=51 names=14
+21:45:23.429 [17832] procmap: tcp=71 udp=28 conns=51 names=14
+21:45:28.422 [17832] procmap: tcp=70 udp=28 conns=50 names=14
+21:45:29.380 [17832] main: click dip=(776,26) id=5
+21:45:29.422 [17832] session: window opened
+21:45:29.777 [17832] stats: up=5 B/s down=9 B/s frames=31 proto=11/2/0
+21:45:33.534 [17832] procmap: tcp=70 udp=28 conns=50 names=14
+21:45:37.964 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:39.068 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:41.656 [17832] stats: up=1 B/s down=1 B/s frames=58 proto=23/6/0
+21:45:44.018 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:45.040 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:46.051 [17832] main: click dip=(795,28) id=4
+21:45:46.051 [17832] history: create start
+21:45:46.104 [17832] history: window opened
+21:45:47.622 [17832] main: click dip=(186,86) id=8
+21:45:50.210 [17832] procmap: tcp=71 udp=28 conns=50 names=14
+21:45:50.816 [17832] history: window closed
+21:45:52.396 [17832] main: click dip=(555,344) id=-1
+21:45:52.558 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:53.170 [17832] main: click dip=(182,98) id=8
+21:45:53.239 [17832] stats: up=828281 B/s down=17827 B/s frames=533 proto=489/8/0
+21:45:53.688 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:54.714 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:55.734 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:55.801 [17832] main: click dip=(218,239) id=204
+21:45:55.801 [17832] app: filter -> SogouCloud.exe (pid=17520)
+21:45:56.504 [17832] main: click dip=(190,94) id=8
+21:45:56.761 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:57.443 [17832] main: click dip=(210,150) id=201
+21:45:57.443 [17832] app: filter -> DeepSeek Harness.exe (pid=7780)
+21:45:57.794 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:45:59.377 [17832] main: click dip=(216,92) id=8
+21:45:59.865 [17832] procmap: tcp=69 udp=28 conns=49 names=14
+21:46:00.209 [17832] main: click dip=(275,179) id=202
+21:46:00.209 [17832] app: filter -> taskhostw.exe (pid=10964)
+21:46:01.277 [17832] procmap: tcp=70 udp=28 conns=50 names=14
+21:46:02.280 [17832] procmap: tcp=71 udp=28 conns=51 names=14
+21:46:03.256 [17832] stats: up=28 B/s down=33 B/s frames=1777 proto=1612/9/0
+21:46:03.314 [17832] procmap: tcp=71 udp=28 conns=51 names=14
+21:46:04.353 [17832] procmap: tcp=70 udp=28 conns=50 names=14
+21:46:43.150 [23376] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:46:43.381 [23376] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:46:43.487 [23376] start: mode=pcap adapter=WLAN
+21:46:53.402 [23376] stats: up=22 B/s down=51 B/s frames=64 proto=32/12/0
+21:46:55.189 [23376] procmap: tcp=77 udp=28 conns=56 names=14
+21:47:03.437 [23376] stats: up=15 B/s down=24 B/s frames=98 proto=55/18/0
+21:47:07.950 [23376] main: click dip=(186,86) id=8
+21:47:09.752 [23376] main: click dip=(150,158) id=201
+21:47:09.754 [23376] app: filter -> DeepSeek Harness.exe (pid=15192)
+21:47:13.462 [23376] stats: up=0 B/s down=0 B/s frames=109 proto=60/18/0
+21:47:14.463 [23376] procmap: tcp=70 udp=28 conns=50 names=14
+21:47:15.560 [23376] main: click dip=(744,36) id=5
+21:47:15.604 [23376] session: window opened
+21:47:19.301 [23376] main: click dip=(830,36) id=4
+21:47:19.301 [23376] history: create start
+21:47:19.350 [23376] history: window opened
+21:47:23.501 [23376] stats: up=0 B/s down=0 B/s frames=135 proto=60/18/0
+21:47:27.226 [23376] procmap: tcp=70 udp=28 conns=50 names=14
+21:47:31.379 [23376] procmap: tcp=71 udp=28 conns=51 names=14
+21:47:33.319 [23376] procmap: tcp=74 udp=28 conns=53 names=14
+21:47:33.519 [23376] stats: up=0 B/s down=0 B/s frames=176 proto=60/18/0
+21:47:34.826 [23376] procmap: tcp=74 udp=28 conns=53 names=14
+21:47:35.873 [23376] procmap: tcp=73 udp=28 conns=52 names=14
+21:47:36.857 [23376] procmap: tcp=73 udp=28 conns=52 names=14
+21:47:37.851 [23376] procmap: tcp=73 udp=28 conns=53 names=14
+21:47:40.369 [23376] procmap: tcp=73 udp=28 conns=53 names=14
+21:47:41.399 [23376] procmap: tcp=73 udp=28 conns=53 names=14
+21:47:42.397 [23376] procmap: tcp=74 udp=28 conns=54 names=14
+21:47:43.418 [23376] procmap: tcp=74 udp=28 conns=54 names=14
+21:47:43.519 [23376] stats: up=0 B/s down=0 B/s frames=319 proto=60/18/0
+21:48:18.840 [23624] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:48:19.074 [23624] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:48:19.177 [23624] start: mode=pcap adapter=WLAN
+21:48:29.117 [23624] stats: up=1 B/s down=2 B/s frames=68 proto=20/3/0
+21:48:37.434 [23624] procmap: tcp=72 udp=28 conns=52 names=14
+21:48:39.119 [23624] stats: up=200 B/s down=394 B/s frames=85 proto=28/7/0
+21:48:43.628 [23624] main: click dip=(186,86) id=8
+21:48:45.434 [23624] main: click dip=(150,158) id=201
+21:48:45.434 [23624] app: filter -> taskhostw.exe (pid=10964)
+21:48:49.145 [23624] stats: up=4 B/s down=7 B/s frames=97 proto=36/7/0
+21:48:51.243 [23624] main: click dip=(744,36) id=5
+21:48:51.285 [23624] session: window opened
+21:48:54.966 [23624] main: click dip=(830,36) id=4
+21:48:54.966 [23624] history: create start
+21:48:55.011 [23624] history: window opened
+21:48:57.497 [23624] procmap: tcp=68 udp=28 conns=48 names=14
+21:48:59.183 [23624] stats: up=0 B/s down=0 B/s frames=107 proto=42/7/0
+21:49:06.986 [23624] procmap: tcp=72 udp=28 conns=51 names=14
+21:49:08.814 [23624] procmap: tcp=72 udp=28 conns=51 names=14
+21:49:09.236 [23624] stats: up=0 B/s down=0 B/s frames=146 proto=46/7/0
+21:49:11.174 [23624] procmap: tcp=72 udp=28 conns=52 names=14
+21:49:12.097 [23624] procmap: tcp=72 udp=28 conns=52 names=14
+21:49:13.046 [23624] procmap: tcp=73 udp=28 conns=53 names=14
+21:49:15.629 [23624] procmap: tcp=73 udp=28 conns=53 names=14
+21:49:16.674 [23624] procmap: tcp=73 udp=28 conns=53 names=14
+21:49:17.712 [23624] procmap: tcp=74 udp=28 conns=54 names=14
+21:49:18.835 [23624] procmap: tcp=74 udp=28 conns=54 names=14
+21:49:19.268 [23624] stats: up=0 B/s down=0 B/s frames=296 proto=54/7/0
+21:49:19.796 [23624] procmap: tcp=73 udp=28 conns=53 names=14
+21:50:09.980 [15328] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+21:50:10.370 [15328] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+21:50:10.569 [15328] start: mode=pcap adapter=WLAN
+21:50:20.420 [15328] stats: up=958 B/s down=83 B/s frames=117 proto=89/2/0
+21:50:28.237 [15328] procmap: tcp=72 udp=28 conns=52 names=14
+21:50:30.444 [15328] stats: up=56153 B/s down=37099 B/s frames=1871 proto=1711/18/0
+21:50:37.251 [15328] procmap: tcp=75 udp=28 conns=56 names=14
+21:50:40.464 [15328] stats: up=2152 B/s down=11901 B/s frames=4850 proto=4519/35/0
+21:50:50.473 [15328] stats: up=19 B/s down=29 B/s frames=4882 proto=4527/37/0
+21:51:00.492 [15328] stats: up=0 B/s down=0 B/s frames=4901 proto=4540/37/0
+21:51:10.509 [15328] stats: up=2 B/s down=0 B/s frames=4929 proto=4556/39/0
+21:51:15.150 [15328] procmap: tcp=72 udp=27 conns=51 names=14
+21:51:20.511 [15328] stats: up=1 B/s down=4 B/s frames=4987 proto=4594/47/0
+21:51:30.531 [15328] stats: up=17 B/s down=24 B/s frames=5008 proto=4607/47/0
+21:51:40.564 [15328] stats: up=64 B/s down=100 B/s frames=5026 proto=4615/51/0
+21:51:50.565 [15328] stats: up=0 B/s down=0 B/s frames=5041 proto=4621/51/0
+21:52:00.569 [15328] stats: up=3 B/s down=2 B/s frames=5059 proto=4634/51/0
+21:52:10.587 [15328] stats: up=0 B/s down=1 B/s frames=5065 proto=4638/51/0
+21:52:10.740 [15328] procmap: tcp=71 udp=28 conns=51 names=14
+21:52:20.591 [15328] stats: up=16 B/s down=24 B/s frames=5094 proto=4648/57/0
+21:52:30.593 [15328] stats: up=25 B/s down=30 B/s frames=5109 proto=4658/57/0
+21:52:40.599 [15328] stats: up=259 B/s down=0 B/s frames=5158 proto=4700/61/0
+21:52:46.594 [15328] procmap: tcp=72 udp=28 conns=52 names=14
+21:52:50.634 [15328] stats: up=7 B/s down=8 B/s frames=5221 proto=4747/61/0
+21:53:00.669 [15328] stats: up=1703 B/s down=1494 B/s frames=5517 proto=4975/90/0
+21:53:05.692 [15328] procmap: tcp=71 udp=28 conns=51 names=14
+21:53:10.683 [15328] stats: up=4661 B/s down=42389 B/s frames=6823 proto=6232/97/0
+21:53:20.688 [15328] stats: up=17 B/s down=24 B/s frames=7416 proto=6773/103/0
+21:53:21.423 [15328] procmap: tcp=73 udp=28 conns=53 names=14
+21:53:30.699 [15328] stats: up=9 B/s down=21 B/s frames=7443 proto=6785/111/0
+21:53:40.706 [15328] stats: up=1718 B/s down=27 B/s frames=7494 proto=6822/117/0
+21:53:47.170 [15328] procmap: tcp=69 udp=28 conns=49 names=14
+21:53:50.714 [15328] stats: up=587 B/s down=1414 B/s frames=7597 proto=6891/127/0
+21:54:00.601 [15328] procmap: tcp=70 udp=28 conns=50 names=14
+21:54:00.724 [15328] stats: up=6710 B/s down=8073 B/s frames=7676 proto=6953/128/0
+21:54:10.766 [15328] stats: up=19 B/s down=22 B/s frames=7778 proto=7021/132/0
+21:54:14.137 [15328] procmap: tcp=71 udp=28 conns=51 names=14
+21:54:20.785 [15328] stats: up=28 B/s down=39 B/s frames=7844 proto=7059/134/0
+21:54:26.054 [15328] procmap: tcp=71 udp=28 conns=51 names=14
+21:54:26.921 [15328] main: click dip=(272,84) id=8
+21:54:27.881 [15328] main: click dip=(226,149) id=201
+21:54:27.881 [15328] app: filter -> DeepSeek Harness.exe (pid=7780)
+21:54:29.679 [15328] main: click dip=(250,88) id=8
+21:54:30.819 [15328] stats: up=258040 B/s down=14150 B/s frames=11223 proto=10281/151/5
+21:54:31.097 [15328] main: click dip=(245,169) id=202
+21:54:32.753 [15328] main: click dip=(245,88) id=8
+21:54:33.352 [15328] main: click dip=(238,176) id=202
+21:54:34.030 [15328] main: click dip=(232,89) id=8
+21:54:34.602 [15328] procmap: tcp=71 udp=28 conns=51 names=14
+21:54:34.770 [15328] main: click dip=(261,182) id=202
+21:54:35.437 [15328] main: click dip=(225,94) id=8
+21:54:36.179 [15328] main: click dip=(166,209) id=203
+21:54:36.179 [15328] app: filter -> SogouCloud.exe (pid=17520)
+21:54:39.786 [15328] main: click dip=(748,34) id=5
+21:54:39.824 [15328] session: window opened
+21:54:41.410 [15328] stats: up=0 B/s down=0 B/s frames=12796 proto=11744/151/5
+21:54:42.327 [15328] main: click dip=(966,31) id=2
+21:54:42.770 [15328] main: click dip=(971,31) id=2
+21:54:42.957 [15328] procmap: tcp=70 udp=28 conns=50 names=14
+21:54:44.362 [15328] main: click dip=(836,35) id=4
+21:54:44.362 [15328] history: create start
+21:54:44.408 [15328] history: window opened
+21:54:49.177 [15328] history: window closed
+21:54:51.168 [15328] procmap: tcp=70 udp=28 conns=50 names=14
+21:54:56.758 [15328] stats: up=0 B/s down=0 B/s frames=12953 proto=11747/151/5
+21:55:06.088 [15328] procmap: tcp=71 udp=28 conns=51 names=14
+21:55:06.772 [15328] stats: up=0 B/s down=0 B/s frames=12962 proto=11750/151/5
+21:55:16.714 [15328] procmap: tcp=75 udp=28 conns=55 names=14
+21:55:16.779 [15328] stats: up=0 B/s down=0 B/s frames=13044 proto=11750/151/5
+21:55:25.380 [15328] procmap: tcp=75 udp=28 conns=55 names=14
+21:55:26.784 [15328] stats: up=0 B/s down=0 B/s frames=13190 proto=11753/151/5
+21:55:33.745 [15328] procmap: tcp=76 udp=28 conns=56 names=14
+21:55:36.829 [15328] stats: up=0 B/s down=0 B/s frames=13349 proto=11756/151/5
+21:55:41.935 [15328] procmap: tcp=76 udp=28 conns=56 names=14
+21:55:46.860 [15328] stats: up=113 B/s down=195 B/s frames=13498 proto=11769/151/5
+21:55:50.425 [15328] procmap: tcp=73 udp=28 conns=53 names=14
+21:55:56.866 [15328] stats: up=3 B/s down=5 B/s frames=13652 proto=11791/151/5
+21:55:58.610 [15328] procmap: tcp=72 udp=28 conns=52 names=14
+21:56:02.154 [15328] main: click dip=(754,38) id=5
+21:56:02.195 [15328] session: window opened
+21:56:06.769 [15328] procmap: tcp=72 udp=28 conns=52 names=14
+21:56:08.050 [15328] stats: up=0 B/s down=0 B/s frames=13887 proto=11794/151/5
+21:56:14.941 [15328] procmap: tcp=72 udp=28 conns=52 names=14
+21:56:18.092 [15328] stats: up=0 B/s down=1 B/s frames=14086 proto=11819/151/5
+21:56:23.642 [15328] main: click dip=(208,87) id=8
+21:56:23.881 [15328] procmap: tcp=87 udp=39 conns=70 names=15
+21:56:25.096 [15328] main: click dip=(485,64) id=-1
+21:56:26.273 [15328] main: click dip=(214,81) id=8
+21:56:27.567 [15328] main: click dip=(201,148) id=201
+21:56:27.567 [15328] app: filter -> DeepSeek Harness.exe (pid=7780)
+21:56:28.669 [15328] stats: up=4505 B/s down=74806 B/s frames=14612 proto=12206/151/5
+21:56:31.469 [15328] main: click dip=(749,45) id=5
+21:56:31.508 [15328] session: window opened
+21:56:32.008 [15328] procmap: tcp=95 udp=41 conns=80 names=15
+21:56:39.276 [15328] stats: up=4924 B/s down=53751 B/s frames=18383 proto=15827/151/5
+21:56:40.208 [15328] procmap: tcp=96 udp=41 conns=81 names=15
+21:56:48.403 [15328] procmap: tcp=96 udp=41 conns=81 names=15
+21:56:49.294 [15328] stats: up=5077 B/s down=42639 B/s frames=21449 proto=18771/151/5
+21:56:56.908 [15328] procmap: tcp=99 udp=41 conns=84 names=15
+21:56:59.337 [15328] stats: up=2204 B/s down=66343 B/s frames=23943 proto=21101/151/5
+21:57:05.691 [15328] procmap: tcp=98 udp=36 conns=79 names=16
+21:57:05.750 [15328] main: click dip=(742,46) id=5
+21:57:05.794 [15328] session: window opened
+21:57:09.556 [15328] stats: up=5296 B/s down=77245 B/s frames=27227 proto=24240/151/5
+21:57:14.438 [15328] procmap: tcp=97 udp=36 conns=78 names=16
+21:57:19.569 [15328] stats: up=8498 B/s down=21233 B/s frames=29731 proto=26594/151/5
+21:57:23.144 [15328] procmap: tcp=100 udp=36 conns=80 names=16
+21:57:29.584 [15328] stats: up=4229 B/s down=48425 B/s frames=32384 proto=29133/151/5
+21:57:31.972 [15328] procmap: tcp=104 udp=36 conns=82 names=16
+21:57:39.592 [15328] stats: up=25 B/s down=51 B/s frames=32768 proto=29469/151/5
+21:57:45.545 [15328] procmap: tcp=100 udp=36 conns=80 names=16
+21:57:49.604 [15328] stats: up=4731 B/s down=47164 B/s frames=34758 proto=31363/151/5
+21:57:53.779 [15328] procmap: tcp=97 udp=36 conns=77 names=16
+21:57:59.618 [15328] stats: up=5377 B/s down=3682 B/s frames=37655 proto=34076/151/5
+21:58:02.312 [15328] procmap: tcp=101 udp=38 conns=83 names=16
+21:58:09.628 [15328] stats: up=4266 B/s down=40870 B/s frames=40773 proto=37034/151/5
+21:58:10.453 [15328] procmap: tcp=104 udp=38 conns=86 names=16
+21:58:18.640 [15328] procmap: tcp=129 udp=51 conns=116 names=17
+21:58:19.658 [15328] stats: up=3962 B/s down=33914 B/s frames=43978 proto=40118/151/5
+21:58:27.277 [15328] procmap: tcp=130 udp=51 conns=117 names=17
+21:58:29.665 [15328] stats: up=4545 B/s down=45068 B/s frames=47304 proto=43316/151/5
+21:58:35.434 [15328] procmap: tcp=127 udp=49 conns=112 names=17
+21:58:39.684 [15328] stats: up=4290 B/s down=38126 B/s frames=50633 proto=46521/151/5
+21:58:43.590 [15328] procmap: tcp=122 udp=49 conns=107 names=16
+21:58:49.716 [15328] stats: up=4779 B/s down=52157 B/s frames=53988 proto=49714/151/5
+21:58:51.800 [15328] procmap: tcp=117 udp=48 conns=101 names=17
+21:58:59.734 [15328] stats: up=4445 B/s down=61883 B/s frames=57344 proto=52903/151/5
+21:59:00.093 [15328] procmap: tcp=119 udp=48 conns=102 names=17
+21:59:08.324 [15328] procmap: tcp=118 udp=48 conns=102 names=17
+21:59:09.744 [15328] stats: up=4780 B/s down=56110 B/s frames=60675 proto=56107/151/5
+21:59:17.900 [15328] procmap: tcp=114 udp=48 conns=98 names=17
+21:59:19.777 [15328] stats: up=0 B/s down=1 B/s frames=62514 proto=57864/151/5
+21:59:29.178 [15328] procmap: tcp=110 udp=46 conns=92 names=16
+21:59:29.818 [15328] stats: up=894992 B/s down=14101 B/s frames=62921 proto=58190/151/5
+21:59:37.783 [15328] procmap: tcp=113 udp=46 conns=95 names=16
+21:59:39.847 [15328] stats: up=4406 B/s down=58304 B/s frames=66354 proto=61509/151/5
+21:59:46.225 [15328] procmap: tcp=117 udp=46 conns=99 names=16
+21:59:49.868 [15328] stats: up=8392 B/s down=41484 B/s frames=69638 proto=64646/151/5
+21:59:54.592 [15328] procmap: tcp=115 udp=46 conns=97 names=16
+21:59:59.917 [15328] stats: up=363817 B/s down=11781 B/s frames=73132 proto=67994/151/5
+22:00:03.043 [15328] procmap: tcp=111 udp=46 conns=93 names=16
+22:00:09.955 [15328] stats: up=4310 B/s down=51028 B/s frames=76237 proto=70907/151/5
+22:00:11.417 [15328] procmap: tcp=108 udp=46 conns=89 names=16
+22:00:19.671 [15328] procmap: tcp=105 udp=46 conns=87 names=16
+22:00:19.988 [15328] stats: up=4709 B/s down=50271 B/s frames=79623 proto=74126/151/5
+22:00:27.845 [15328] procmap: tcp=100 udp=46 conns=82 names=16
+22:00:30.009 [15328] stats: up=4315 B/s down=61459 B/s frames=82921 proto=77274/151/5
+22:00:36.313 [15328] procmap: tcp=98 udp=46 conns=80 names=16
+22:00:40.026 [15328] stats: up=1564950 B/s down=64226 B/s frames=87046 proto=81283/151/5
+22:00:44.864 [15328] procmap: tcp=98 udp=46 conns=80 names=16
+22:00:50.078 [15328] stats: up=4488 B/s down=69736 B/s frames=90061 proto=84174/151/5
+22:00:53.244 [15328] procmap: tcp=102 udp=46 conns=84 names=17
+22:01:00.095 [15328] stats: up=4980 B/s down=78704 B/s frames=93526 proto=87511/151/5
+22:01:01.833 [15328] procmap: tcp=102 udp=46 conns=84 names=17
+22:01:10.098 [15328] stats: up=265862 B/s down=12738 B/s frames=97006 proto=90833/151/5
+22:01:10.891 [15328] procmap: tcp=101 udp=46 conns=83 names=17
+22:01:19.168 [15328] procmap: tcp=97 udp=45 conns=78 names=17
+22:01:20.100 [15328] stats: up=4474 B/s down=71288 B/s frames=100121 proto=93835/151/5
+22:02:42.071 [ 3440] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:02:42.083 [ 3440] theme: startup dark
+22:02:42.099 [ 3440] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:02:42.207 [ 3440] start: mode=pcap adapter=WLAN
+22:05:50.170 [ 3384] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:05:50.182 [ 3384] theme: startup dark
+22:05:50.199 [ 3384] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:05:50.297 [ 3384] start: mode=pcap adapter=WLAN
+22:06:00.212 [ 3384] stats: up=742210 B/s down=31915 B/s frames=3045 proto=2916/18/0
+22:06:01.098 [ 3384] procmap: tcp=94 udp=44 conns=74 names=17
+22:06:10.142 [ 3384] procmap: tcp=92 udp=44 conns=72 names=17
+22:06:10.212 [ 3384] stats: up=4926 B/s down=87814 B/s frames=6767 proto=6446/32/0
+22:06:12.673 [17528] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:06:12.681 [17528] theme: startup dark
+22:06:12.699 [17528] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:06:12.801 [17528] start: mode=pcap adapter=WLAN
+22:06:16.797 [17528] main: click dip=(744,36) id=5
+22:06:16.836 [17528] session: window opened
+22:06:20.213 [ 3384] stats: up=131 B/s down=449 B/s frames=7662 proto=7201/63/0
+22:06:21.592 [ 3384] procmap: tcp=86 udp=44 conns=65 names=17
+22:06:30.073 [22924] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:06:30.083 [22924] theme: startup dark
+22:06:30.099 [22924] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:06:30.198 [22924] start: mode=pcap adapter=WLAN
+22:06:30.216 [ 3384] stats: up=593 B/s down=6655 B/s frames=12474 proto=11867/83/0
+22:06:30.988 [ 3384] procmap: tcp=81 udp=44 conns=61 names=17
+22:06:33.166 [22924] main: click dip=(744,36) id=5
+22:06:33.214 [22924] session: window opened
+22:06:40.236 [ 3384] stats: up=30563 B/s down=40379 B/s frames=14870 proto=14202/90/0
+22:06:41.757 [ 3384] procmap: tcp=83 udp=44 conns=63 names=16
+22:06:50.273 [ 3384] stats: up=1312 B/s down=5916 B/s frames=17926 proto=17100/100/0
+22:06:50.706 [ 3384] procmap: tcp=86 udp=44 conns=65 names=16
+22:07:00.275 [ 3384] stats: up=51 B/s down=73 B/s frames=18081 proto=17198/132/0
+22:07:09.523 [ 3384] procmap: tcp=88 udp=44 conns=68 names=16
+22:07:10.308 [ 3384] stats: up=45 B/s down=49 B/s frames=18247 proto=17309/140/0
+22:07:20.310 [ 3384] stats: up=98042 B/s down=77880 B/s frames=18886 proto=17904/156/0
+22:07:22.344 [ 3384] procmap: tcp=94 udp=43 conns=72 names=16
+22:11:00.534 [ 8508] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:11:00.544 [ 8508] theme: startup dark
+22:11:00.559 [ 8508] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:11:00.662 [ 8508] start: mode=pcap adapter=WLAN
+22:11:05.132 [ 8508] main: click dip=(830,36) id=4
+22:11:05.132 [ 8508] history: create start
+22:11:05.180 [ 8508] history: window opened
+22:11:07.017 [ 8508] main: click dip=(744,36) id=5
+22:11:07.055 [ 8508] session: window opened
+22:15:13.213 [10204] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:15:13.232 [10204] theme: startup dark
+22:15:13.250 [10204] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:15:13.356 [10204] start: mode=pcap adapter=WLAN
+22:15:17.800 [10204] main: click dip=(440,86) id=11
+22:15:18.906 [10204] bpf: set "tcp port 443"
+22:15:19.008 [10204] stop
+22:15:19.010 [10204] bpf: applied "tcp port 443"
+22:15:19.011 [10204] start: mode=pcap adapter=WLAN
+22:15:20.793 [10204] main: click dip=(830,36) id=4
+22:15:20.793 [10204] history: create start
+22:15:20.839 [10204] history: window opened
+22:15:22.658 [10204] main: click dip=(744,36) id=5
+22:15:22.695 [10204] session: window opened
+22:15:23.907 [10204] stats: up=745 B/s down=1650 B/s frames=681 proto=681/0/0
+22:23:06.538 [ 7944] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:23:06.545 [ 7944] file: loading replay_demo.pcap (30840 bytes)
+22:23:06.546 [ 7944] file: packets=150 bytes=28416 tcp=113 udp=37 other=0 span=11.920s sessions=0
+22:23:06.558 [ 7944] theme: startup dark
+22:23:06.572 [ 7944] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:23:06.572 [ 7944] file: loading replay_demo.pcap (30840 bytes)
+22:23:06.573 [ 7944] file: packets=150 bytes=28416 tcp=113 udp=37 other=0 span=11.920s sessions=0
+22:23:10.098 [ 7944] main: click dip=(38,176) id=-1
+22:30:38.189 [11740] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:30:38.195 [11740] file: loading sample6.pcap (6063 bytes)
+22:30:38.195 [11740] file: packets=34 bytes=5495 tcp=28 udp=6 other=0 span=8.250s sessions=0
+22:30:38.206 [11740] theme: startup dark
+22:30:38.217 [11740] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:30:38.217 [11740] file: loading sample6.pcap (6063 bytes)
+22:30:38.217 [11740] file: packets=34 bytes=5495 tcp=28 udp=6 other=0 span=8.250s sessions=0
+22:30:41.661 [11740] main: click dip=(830,36) id=4
+22:30:41.661 [11740] history: create start
+22:30:41.715 [11740] history: window opened
+22:30:43.641 [11740] main: click dip=(744,36) id=5
+22:30:43.685 [11740] session: window opened
+22:31:34.736 [ 8404] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:31:34.736 [ 8404] file: loading sample6.pcap (6063 bytes)
+22:31:34.736 [ 8404] file: packets=34 bytes=5495 tcp=28 udp=6 other=0 span=8.250s sessions=0
+22:31:34.746 [ 8404] theme: startup dark
+22:31:34.757 [ 8404] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:31:34.757 [ 8404] file: loading sample6.pcap (6063 bytes)
+22:31:34.758 [ 8404] file: packets=34 bytes=5495 tcp=28 udp=6 other=0 span=8.250s sessions=0
+22:31:38.195 [ 8404] main: click dip=(830,36) id=4
+22:31:38.196 [ 8404] history: create start
+22:31:38.250 [ 8404] history: window opened
+22:31:40.192 [ 8404] main: click dip=(744,36) id=5
+22:31:40.238 [ 8404] session: window opened
+22:32:55.417 [ 5288] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:32:55.418 [ 5288] file: loading sample6.pcap (6063 bytes)
+22:32:55.418 [ 5288] file: packets=34 bytes=5495 tcp=28 udp=6 other=0 span=8.250s sessions=0
+22:32:55.427 [ 5288] theme: startup dark
+22:32:55.439 [ 5288] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:32:55.440 [ 5288] file: loading sample6.pcap (6063 bytes)
+22:32:55.440 [ 5288] file: packets=34 bytes=5495 tcp=28 udp=6 other=0 span=8.250s sessions=0
+22:32:58.883 [ 5288] main: click dip=(830,36) id=4
+22:32:58.884 [ 5288] history: create start
+22:32:58.939 [ 5288] history: window opened
+22:33:00.875 [ 5288] main: click dip=(744,36) id=5
+22:33:00.911 [ 5288] session: window opened
+22:34:51.429 [16732] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:34:51.444 [16732] theme: startup light
+22:34:51.466 [16732] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:34:51.573 [16732] start: mode=pcap adapter=WLAN
+22:34:55.487 [16732] main: click dip=(830,36) id=4
+22:34:55.487 [16732] history: create start
+22:34:55.530 [16732] history: window opened
+22:36:02.718 [ 3424] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:36:02.730 [ 3424] theme: startup light
+22:36:02.745 [ 3424] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:36:02.848 [ 3424] start: mode=pcap adapter=WLAN
+22:36:06.792 [ 3424] main: click dip=(830,36) id=4
+22:36:06.792 [ 3424] history: create start
+22:36:06.838 [ 3424] history: window opened
+22:37:19.107 [24580] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:37:19.323 [24580] theme: startup dark
+22:37:19.336 [24580] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:37:19.442 [24580] start: mode=pcap adapter=WLAN
+22:37:23.067 [24580] main: click dip=(590,86) id=16
+22:37:23.067 [24580] autostop: mode=1
+22:37:29.381 [24580] stats: up=0 B/s down=0 B/s frames=65 proto=17/2/41
+22:37:37.997 [24580] procmap: tcp=88 udp=46 conns=70 names=16
+22:37:39.407 [24580] stats: up=956 B/s down=1463 B/s frames=225 proto=150/20/50
+22:37:49.882 [24580] procmap: tcp=91 udp=45 conns=74 names=16
+22:37:50.180 [24580] stats: up=78 B/s down=387 B/s frames=573 proto=431/37/97
+22:38:00.182 [24580] stats: up=304 B/s down=184 B/s frames=1045 proto=870/42/124
+22:38:03.306 [24580] procmap: tcp=90 udp=45 conns=73 names=16
+22:38:10.184 [24580] stats: up=83 B/s down=207 B/s frames=1648 proto=1389/55/186
+22:38:16.197 [24580] procmap: tcp=82 udp=44 conns=64 names=16
+22:38:20.186 [24580] stats: up=35 B/s down=103 B/s frames=2133 proto=1777/82/245
+22:38:23.108 [24580] stop
+22:38:23.110 [24580] autostop: failed 无法写入 C:\Users\allkeyboard\Documents\PacketLens\summary-20261207-223823.json
+22:39:22.843 [18532] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:39:23.060 [18532] theme: startup dark
+22:39:23.075 [18532] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:39:23.178 [18532] start: mode=pcap adapter=WLAN
+22:39:26.809 [18532] main: click dip=(590,86) id=16
+22:39:26.810 [18532] autostop: mode=1
+22:39:33.618 [18532] stats: up=122 B/s down=0 B/s frames=38 proto=28/0/8
+22:39:43.653 [18532] stats: up=1469 B/s down=506 B/s frames=79 proto=56/4/16
+22:39:44.151 [18532] procmap: tcp=93 udp=46 conns=76 names=17
+22:39:53.680 [18532] stats: up=258210 B/s down=44626 B/s frames=2553 proto=2467/10/69
+22:39:54.186 [18532] procmap: tcp=94 udp=46 conns=77 names=17
+22:40:03.714 [18532] stats: up=1624 B/s down=330 B/s frames=3350 proto=3205/16/111
+22:40:06.238 [18532] procmap: tcp=89 udp=46 conns=72 names=17
+22:40:13.714 [18532] stats: up=56402 B/s down=12622 B/s frames=5041 proto=4768/39/213
+22:40:15.529 [18532] procmap: tcp=92 udp=46 conns=75 names=17
+22:40:23.742 [18532] stats: up=3483 B/s down=606 B/s frames=6063 proto=5690/62/284
+22:40:27.150 [18532] stop
+22:40:27.151 [18532] autostop: failed 无法写入 C:\Users\allkeyboard\Documents\PacketLens\summary-20261207-224027.json（错误 5）
+22:41:25.615 [14612] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:41:25.624 [14612] theme: startup dark
+22:41:25.637 [14612] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:41:25.736 [14612] start: mode=pcap adapter=WLAN
+22:41:29.593 [14612] main: click dip=(590,86) id=16
+22:41:29.593 [14612] autostop: mode=1
+22:41:35.662 [14612] stats: up=257 B/s down=176 B/s frames=1994 proto=1911/1/80
+22:41:36.877 [14612] main: click dip=(574,36) id=10
+22:41:36.877 [14612] theme: switched to light
+22:41:37.187 [14612] procmap: tcp=94 udp=46 conns=77 names=17
+22:41:38.093 [14612] main: click dip=(574,36) id=10
+22:41:38.093 [14612] theme: switched to dark
+22:41:39.013 [14612] main: click dip=(574,36) id=10
+22:41:39.013 [14612] theme: switched to light
+22:41:40.213 [14612] main: click dip=(574,36) id=10
+22:41:40.214 [14612] theme: switched to dark
+22:41:41.555 [14612] main: click dip=(574,36) id=10
+22:41:41.555 [14612] theme: switched to light
+22:41:42.334 [14612] main: click dip=(574,36) id=10
+22:41:42.336 [14612] theme: switched to dark
+22:41:43.548 [14612] main: click dip=(837,40) id=4
+22:41:43.548 [14612] history: create start
+22:41:43.600 [14612] history: window opened
+22:41:45.879 [14612] history: window closed
+22:41:45.888 [14612] stats: up=0 B/s down=131 B/s frames=3340 proto=3187/22/127
+22:41:46.623 [14612] main: click dip=(751,37) id=5
+22:41:46.664 [14612] session: window opened
+22:41:47.557 [14612] procmap: tcp=95 udp=46 conns=78 names=17
+22:41:52.202 [14612] columns: session resized
+22:41:53.746 [14612] columns: session resized
+22:41:56.468 [14612] stats: up=2183 B/s down=33251 B/s frames=4584 proto=4325/54/199
+22:41:57.296 [14612] procmap: tcp=95 udp=46 conns=78 names=17
+22:41:57.733 [14612] columns: session resized
+22:42:02.360 [14612] columns: session resized
+22:42:06.067 [14612] procmap: tcp=96 udp=46 conns=79 names=17
+22:42:07.126 [14612] stats: up=50210 B/s down=32654 B/s frames=7163 proto=6816/67/267
+22:42:14.806 [14612] procmap: tcp=97 udp=46 conns=80 names=17
+22:42:17.793 [14612] stats: up=5900 B/s down=6770 B/s frames=9166 proto=8660/122/356
+22:42:24.251 [14612] procmap: tcp=104 udp=46 conns=86 names=17
+22:42:28.515 [14612] stats: up=1336 B/s down=3315 B/s frames=10125 proto=9526/170/396
+22:42:29.647 [14612] stop
+22:42:29.649 [14612] autostop: saved C:\Users\allkeyboard\Documents\deepseek-harness\default-workspace\packetlens\PacketLens-summary-20261207-224229.json reason=抓到 1 分钟
+22:42:49.045 [25400] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:42:49.283 [25400] theme: startup dark
+22:42:49.298 [25400] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:42:49.402 [25400] start: mode=pcap adapter=WLAN
+22:42:53.320 [25400] main: click dip=(830,36) id=4
+22:42:53.321 [25400] history: create start
+22:42:53.373 [25400] history: window opened
+22:42:55.972 [25400] main: click dip=(744,36) id=5
+22:42:56.013 [25400] session: window opened
+22:44:19.880 [23236] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:44:19.897 [23236] theme: startup light
+22:44:19.913 [23236] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:44:20.023 [23236] start: mode=pcap adapter=WLAN
+22:44:23.933 [23236] main: click dip=(830,36) id=4
+22:44:23.933 [23236] history: create start
+22:44:23.983 [23236] history: window opened
+22:45:05.072 [ 5960] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:45:05.416 [ 5960] theme: startup dark
+22:45:05.458 [ 5960] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:45:05.585 [ 5960] start: mode=pcap adapter=WLAN
+22:45:09.239 [ 5960] main: click dip=(440,86) id=11
+22:45:10.852 [ 5960] bpf: set "tcp port 443"
+22:45:10.914 [ 5960] stop
+22:45:10.915 [ 5960] bpf: applied "tcp port 443"
+22:45:10.915 [ 5960] start: mode=pcap adapter=WLAN
+22:45:12.682 [ 5960] main: click dip=(1000,500) id=-1
+22:47:24.658 [24860] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:47:24.827 [24860] theme: startup dark
+22:47:24.841 [24860] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:47:24.932 [24860] start: mode=pcap adapter=WLAN
+22:47:28.170 [24860] main: click dip=(1049,214) id=-1
+22:47:28.458 [24860] main: click dip=(1052,266) id=-1
+22:47:29.356 [24860] main: click dip=(1079,24) id=10
+22:47:29.356 [24860] theme: switched to light
+22:47:32.146 [24860] main: click dip=(1079,24) id=10
+22:47:32.147 [24860] theme: switched to dark
+22:47:32.784 [24860] main: click dip=(1079,24) id=10
+22:47:32.785 [24860] theme: switched to light
+22:47:34.156 [24860] main: click dip=(1079,24) id=10
+22:47:34.157 [24860] theme: switched to dark
+22:47:34.376 [24860] procmap: tcp=119 udp=49 conns=105 names=18
+22:47:34.675 [24860] main: click dip=(1079,24) id=10
+22:47:34.675 [24860] theme: switched to light
+22:47:35.228 [24860] main: click dip=(1079,24) id=10
+22:47:35.228 [24860] theme: switched to dark
+22:47:35.895 [24860] stats: up=271769 B/s down=40437 B/s frames=1559 proto=1393/71/91
+22:47:35.992 [24860] main: click dip=(1079,24) id=10
+22:47:35.992 [24860] theme: switched to light
+22:47:36.773 [24860] main: click dip=(1079,24) id=10
+22:47:36.773 [24860] theme: switched to dark
+22:47:38.590 [24860] main: click dip=(190,76) id=8
+22:47:41.613 [24860] main: click dip=(328,176) id=202
+22:47:42.195 [24860] main: click dip=(203,90) id=8
+22:47:43.216 [24860] main: click dip=(163,124) id=200
+22:47:43.455 [24860] procmap: tcp=115 udp=49 conns=101 names=18
+22:47:43.649 [24860] main: click dip=(168,100) id=-1
+22:47:44.134 [24860] main: click dip=(193,61) id=-1
+22:47:44.400 [24860] main: click dip=(185,81) id=8
+22:47:45.269 [24860] main: click dip=(165,147) id=201
+22:47:45.269 [24860] app: filter -> pid (pid=7376)
+22:47:45.736 [24860] main: click dip=(160,91) id=8
+22:47:46.538 [24860] stats: up=20856 B/s down=7713 B/s frames=3378 proto=3147/77/147
+22:47:51.730 [24860] main: click dip=(359,320) id=-1
+22:47:52.215 [24860] main: click dip=(176,82) id=8
+22:47:52.417 [24860] procmap: tcp=108 udp=49 conns=95 names=18
+22:47:52.749 [24860] main: click dip=(178,126) id=200
+22:47:52.749 [24860] app: filter -> all
+22:47:53.869 [24860] main: click dip=(435,87) id=11
+22:47:56.567 [24860] stats: up=4091 B/s down=6601 B/s frames=4720 proto=4450/81/174
+22:48:01.319 [24860] main: click dip=(799,198) id=12
+22:48:01.319 [24860] bpf: cleared
+22:48:01.423 [24860] stop
+22:48:01.425 [24860] start: mode=pcap adapter=WLAN
+22:48:02.086 [24860] procmap: tcp=104 udp=49 conns=90 names=18
+22:48:04.522 [24860] main: click dip=(477,98) id=11
+22:48:05.223 [24860] main: click dip=(505,148) id=-1
+22:48:05.591 [24860] main: click dip=(488,166) id=-1
+22:48:05.823 [24860] main: click dip=(488,174) id=-1
+22:48:06.575 [24860] stats: up=365791 B/s down=93428 B/s frames=1276 proto=1265/6/3
+22:48:09.648 [24860] bpf: cleared
+22:48:09.699 [24860] stop
+22:48:09.699 [24860] start: mode=pcap adapter=WLAN
+22:48:11.133 [24860] procmap: tcp=103 udp=49 conns=89 names=18
+22:48:13.282 [24860] main: click dip=(582,90) id=16
+22:48:13.284 [24860] autostop: mode=1
+22:48:14.140 [24860] main: click dip=(606,88) id=16
+22:48:14.141 [24860] autostop: mode=2
+22:48:14.671 [24860] main: click dip=(606,88) id=16
+22:48:14.671 [24860] autostop: mode=3
+22:48:15.802 [24860] main: click dip=(606,88) id=16
+22:48:15.802 [24860] autostop: mode=4
+22:48:16.208 [24860] main: click dip=(606,88) id=16
+22:48:16.208 [24860] autostop: mode=0
+22:48:16.578 [24860] stats: up=142070 B/s down=61450 B/s frames=1297 proto=1188/19/80
+22:48:17.595 [24860] main: click dip=(1226,40) id=5
+22:48:17.705 [24860] session: window opened
+22:48:20.676 [24860] procmap: tcp=99 udp=49 conns=85 names=18
+22:48:29.474 [24860] stats: up=883 B/s down=885 B/s frames=2735 proto=2479/49/187
+22:48:30.714 [24860] procmap: tcp=98 udp=49 conns=84 names=18
+22:48:35.258 [24860] columns: session resized
+22:48:40.081 [24860] stats: up=12616 B/s down=4247 B/s frames=3315 proto=3026/69/200
+22:48:41.439 [24860] procmap: tcp=99 udp=49 conns=85 names=18
+22:48:44.529 [24860] main: click dip=(1320,38) id=4
+22:48:44.529 [24860] history: create start
+22:48:44.582 [24860] history: window opened
+22:48:50.246 [24860] procmap: tcp=99 udp=48 conns=84 names=17
+22:48:51.342 [24860] stats: up=1178 B/s down=63762 B/s frames=4514 proto=4141/88/264
+22:48:59.720 [24860] procmap: tcp=102 udp=47 conns=86 names=17
+22:49:01.478 [24860] stats: up=401 B/s down=8207 B/s frames=5837 proto=5332/124/352
+22:49:07.523 [24860] history: window closed
+22:49:08.049 [24860] main: click dip=(1245,58) id=-1
+22:49:08.306 [24860] main: click dip=(1242,43) id=5
+22:49:08.347 [24860] session: window opened
+22:49:08.940 [24860] procmap: tcp=97 udp=47 conns=81 names=17
+22:49:14.233 [24860] stats: up=17158 B/s down=15539 B/s frames=8410 proto=7746/156/464
+22:49:17.894 [24860] procmap: tcp=100 udp=47 conns=84 names=17
+22:49:25.812 [24860] stats: up=789 B/s down=5698 B/s frames=9321 proto=8511/205/550
+22:49:27.400 [24860] procmap: tcp=101 udp=47 conns=85 names=18
+22:49:37.471 [24860] procmap: tcp=103 udp=47 conns=87 names=18
+22:49:37.740 [24860] stats: up=215527 B/s down=14710 B/s frames=11202 proto=10232/243/659
+22:49:47.761 [24860] stats: up=0 B/s down=0 B/s frames=12318 proto=11277/248/712
+22:49:50.272 [24860] procmap: tcp=96 udp=47 conns=80 names=18
+22:49:57.765 [24860] stats: up=783 B/s down=2649 B/s frames=13071 proto=11960/273/755
+22:50:00.397 [24860] procmap: tcp=95 udp=47 conns=79 names=18
+22:50:07.776 [24860] stats: up=386 B/s down=1011 B/s frames=13342 proto=12174/295/788
+22:50:11.644 [24860] procmap: tcp=94 udp=47 conns=78 names=18
+22:50:17.789 [24860] stats: up=38 B/s down=42 B/s frames=14387 proto=13137/309/846
+22:50:23.390 [24860] procmap: tcp=96 udp=47 conns=80 names=18
+22:50:27.790 [24860] stats: up=94192 B/s down=8782 B/s frames=15227 proto=13933/321/871
+22:50:28.240 [24860] main: click dip=(1294,35) id=4
+22:50:28.240 [24860] history: create start
+22:50:28.283 [24860] history: window opened
+22:50:34.695 [24860] procmap: tcp=93 udp=47 conns=77 names=17
+22:50:39.928 [24860] stats: up=180479 B/s down=24626 B/s frames=16814 proto=15397/339/967
+22:50:44.431 [24860] columns: history resized
+22:50:46.492 [24860] procmap: tcp=92 udp=47 conns=76 names=17
+22:50:50.497 [24860] stats: up=2550 B/s down=4715 B/s frames=17083 proto=15540/362/1063
+22:50:56.286 [24860] procmap: tcp=97 udp=47 conns=81 names=17
+22:51:00.516 [24860] stats: up=638 B/s down=5214 B/s frames=18163 proto=16367/400/1265
+22:51:06.410 [24860] procmap: tcp=101 udp=47 conns=85 names=18
+22:51:10.551 [24860] stats: up=3249 B/s down=1277 B/s frames=18372 proto=16503/425/1311
+22:51:17.825 [24860] procmap: tcp=99 udp=48 conns=84 names=17
+22:51:21.772 [24860] stats: up=3681 B/s down=26781 B/s frames=18813 proto=16797/462/1409
+22:51:27.104 [24860] procmap: tcp=100 udp=46 conns=83 names=18
+22:51:31.778 [24860] stats: up=543 B/s down=1600 B/s frames=19624 proto=17510/502/1465
+22:51:38.010 [24860] procmap: tcp=100 udp=46 conns=83 names=18
+22:51:41.796 [24860] stats: up=20 B/s down=9 B/s frames=20714 proto=18487/518/1536
+22:51:49.774 [24860] procmap: tcp=98 udp=46 conns=81 names=18
+22:51:51.830 [24860] stats: up=20183 B/s down=11031 B/s frames=21526 proto=19240/535/1574
+22:51:58.998 [24860] procmap: tcp=96 udp=46 conns=79 names=18
+22:52:01.844 [24860] stats: up=1310 B/s down=5577 B/s frames=22343 proto=19939/555/1660
+22:52:08.503 [24860] procmap: tcp=98 udp=46 conns=81 names=18
+22:52:09.338 [24860] history: window closed
+22:52:11.518 [24860] main: click dip=(1616,22) id=1
+22:52:11.519 [24860] stop
+22:52:11.889 [24860] stats: up=58233 B/s down=35987 B/s frames=24883 proto=22357/587/1743
+22:52:14.561 [24860] main: click dip=(1620,46) id=1
+22:52:14.563 [24860] start: mode=pcap adapter=WLAN
+22:52:15.431 [24860] main: click dip=(1620,46) id=1
+22:52:15.435 [24860] stop
+22:52:16.451 [24860] main: click dip=(1612,122) id=3
+22:52:22.588 [24860] stats: up=0 B/s down=0 B/s frames=151 proto=139/1/11
+22:52:23.042 [24860] stop
+22:52:23.175 [26344] init: adapters=8 npcap=yes elevated=yes selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+22:52:23.389 [26344] theme: startup dark
+22:52:23.420 [26344] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+22:52:23.525 [26344] start: mode=pcap adapter=WLAN
+22:52:25.249 [26344] main: click dip=(1605,68) id=-1
+22:52:25.468 [26344] main: click dip=(1610,51) id=1
+22:52:25.477 [26344] stop
+22:52:33.971 [26344] stats: up=0 B/s down=0 B/s frames=913 proto=886/2/23
+22:52:35.179 [26344] main: click dip=(1613,45) id=1
+22:52:35.181 [26344] start: mode=pcap adapter=WLAN
+22:52:37.225 [26344] main: click dip=(1613,45) id=1
+22:52:37.227 [26344] stop
+22:52:38.741 [26344] main: click dip=(1336,40) id=4
+22:52:38.741 [26344] history: create start
+22:52:38.794 [26344] history: window opened
+22:52:45.048 [26344] stats: up=0 B/s down=0 B/s frames=821 proto=791/12/18
+22:52:46.173 [26344] history: filter applied -> [tcp] matched=791 stored=801
+22:52:49.379 [26344] history: filter applied -> [udp] matched=10 stored=801
+22:52:55.055 [26344] stats: up=0 B/s down=0 B/s frames=821 proto=791/12/18
+22:52:58.515 [26344] history: window closed
+22:52:59.620 [26344] main: click dip=(1068,41) id=10
+22:52:59.620 [26344] theme: switched to light
+22:53:01.057 [26344] main: click dip=(1258,38) id=5
+22:53:01.104 [26344] session: window opened
+22:53:02.340 [26344] main: click dip=(1344,34) id=4
+22:53:02.340 [26344] history: create start
+22:53:02.386 [26344] history: window opened
+22:53:03.816 [26344] history: window closed
+22:53:04.543 [26344] main: click dip=(1076,38) id=10
+22:53:04.543 [26344] theme: switched to dark
+22:53:05.157 [26344] main: click dip=(982,162) id=-1
+22:53:05.391 [26344] main: click dip=(970,338) id=-1
+22:53:05.624 [26344] main: click dip=(1036,638) id=-1
+22:53:05.876 [26344] main: click dip=(1086,591) id=-1
+22:53:06.126 [26344] main: click dip=(996,565) id=-1
+22:53:06.292 [26344] main: click dip=(958,564) id=-1
+22:53:07.995 [26344] stats: up=0 B/s down=0 B/s frames=821 proto=791/12/18
+22:53:09.249 [26344] main: click dip=(1568,842) id=-1
+22:53:09.470 [26344] main: click dip=(1571,902) id=-1
+22:53:09.666 [26344] main: click dip=(1380,896) id=-1
+22:53:09.816 [26344] main: click dip=(1173,878) id=-1
+22:53:10.016 [26344] main: click dip=(979,887) id=-1
+22:53:10.183 [26344] main: click dip=(757,885) id=-1
+22:53:10.333 [26344] main: click dip=(511,864) id=-1
+22:53:10.484 [26344] main: click dip=(252,848) id=-1
+22:53:10.749 [26344] main: click dip=(116,922) id=-1
+22:53:11.585 [26344] main: click dip=(269,780) id=-1
+22:53:12.487 [26344] main: click dip=(41,41) id=-1
+22:53:12.738 [26344] main: click dip=(34,35) id=-1
+22:53:12.972 [26344] main: click dip=(27,31) id=-1
+22:53:13.189 [26344] main: click dip=(26,27) id=-1
+22:53:14.308 [26344] main: click dip=(206,23) id=-1
+22:53:14.742 [26344] main: click dip=(206,89) id=8
+22:53:16.420 [26344] main: click dip=(216,84) id=8
+22:53:17.282 [26344] main: click dip=(437,85) id=11
+22:53:18.009 [26344] main: click dip=(437,85) id=11
+22:53:19.835 [26344] main: click dip=(1569,96) id=-1
+22:53:20.051 [26344] main: click dip=(1563,78) id=-1
+22:53:20.435 [26344] main: click dip=(1471,25) id=2
+22:53:21.428 [26344] main: click dip=(1470,203) id=104
+22:53:22.088 [26344] stats: up=0 B/s down=0 B/s frames=821 proto=791/12/18
+22:53:22.222 [26344] main: click dip=(1470,35) id=2
+22:53:23.824 [26344] main: click dip=(1602,24) id=1
+22:53:24.575 [26344] main: click dip=(1657,28) id=1
+22:53:24.579 [26344] pcap_open_live failed: Error opening adapter: 系统找不到指定的设备。 (20)
+22:53:24.580 [26344] start: mode=counter adapter=vEthernet (Default Switch) (pcap unavailable: Error opening adapter: 系统找不到指定的设备。 (20))
+22:53:25.671 [26344] main: click dip=(1446,41) id=2
+22:53:28.335 [26344] main: click dip=(1484,228) id=105
+22:53:28.445 [26344] stop
+22:53:28.446 [26344] start: mode=pcap adapter=以太网
+22:53:29.219 [26344] main: click dip=(1465,41) id=2
+22:53:31.278 [26344] main: click dip=(1483,257) id=106
+22:53:31.304 [26344] stop
+22:53:31.305 [26344] pcap_open_live failed: failed to set hardware filter to non-promiscuous mode
+22:53:31.307 [26344] start: mode=counter adapter=本地连接* 1 (pcap unavailable: failed to set hardware filter to non-promiscuous mode)
+22:53:31.807 [26344] main: click dip=(1479,22) id=2
+22:53:33.928 [26344] stats: up=0 B/s down=0 B/s frames=0 proto=0/0/0
+22:53:37.188 [26344] main: click dip=(1592,83) id=100
+22:53:37.233 [26344] stop
+22:53:37.235 [26344] pcap_open_live failed: Error opening adapter: 系统找不到指定的设备。 (20)
+22:53:37.237 [26344] start: mode=counter adapter=Loopback Pseudo-Interface 1 (pcap unavailable: Error opening adapter: 系统找不到指定的设备。 (20))
+22:53:37.768 [26344] main: click dip=(1464,27) id=2
+22:53:41.024 [26344] main: click dip=(1570,109) id=101
+22:53:41.083 [26344] stop
+22:53:41.085 [26344] start: mode=pcap adapter=VMware Network Adapter VMnet1
+22:53:41.608 [26344] main: click dip=(1480,51) id=2
+22:53:43.716 [26344] main: click dip=(1580,141) id=102
+22:53:43.725 [26344] stop
+22:53:43.727 [26344] start: mode=pcap adapter=VMware Network Adapter VMnet8
+22:53:44.520 [26344] stats: up=193 B/s down=8052 B/s frames=8 proto=8/0/0
+22:53:51.444 [26344] main: click dip=(216,80) id=8
+22:53:54.400 [26344] main: click dip=(190,149) id=201
+22:53:54.400 [26344] app: filter -> msedge.exe (pid=18092)
+22:53:54.994 [26344] main: click dip=(204,93) id=8
+22:53:55.149 [26344] stats: up=78 B/s down=97 B/s frames=360 proto=360/0/0
+22:53:56.934 [26344] main: click dip=(198,122) id=200
+22:53:56.934 [26344] app: filter -> all
+22:53:58.546 [26344] main: click dip=(1245,34) id=5
+22:53:58.587 [26344] session: window opened
+22:54:02.248 [26344] main: click dip=(1310,24) id=4
+22:54:02.249 [26344] history: create start
+22:54:02.297 [26344] history: window opened
+22:54:04.314 [26344] procmap: tcp=108 udp=46 conns=90 names=254
+22:54:06.710 [26344] stats: up=4 B/s down=20 B/s frames=389 proto=389/0/0
+22:54:17.313 [26344] stats: up=0 B/s down=0 B/s frames=436 proto=436/0/0
+22:54:21.604 [26344] history: window closed
+22:54:23.651 [26344] stop
+23:00:29.580 [ 9880] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:00:29.602 [ 9880] theme: startup dark
+23:00:29.630 [ 9880] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:00:29.833 [ 9880] start: mode=pcap adapter=WLAN
+23:00:38.573 [ 9880] procmap: tcp=106 udp=46 conns=89 names=18
+23:00:39.654 [ 9880] stats: up=23130 B/s down=877469 B/s frames=4325 proto=4159/70/91
+23:00:42.148 [24904] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:00:42.170 [24904] theme: startup dark
+23:00:42.198 [24904] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:00:42.396 [24904] start: mode=pcap adapter=WLAN
+23:00:46.605 [24904] main: click dip=(744,36) id=5
+23:00:46.679 [24904] session: window opened
+23:00:47.876 [ 9880] procmap: tcp=112 udp=48 conns=97 names=19
+23:00:49.658 [ 9880] stats: up=266251 B/s down=917676 B/s frames=7579 proto=7272/119/172
+23:00:56.434 [ 9880] procmap: tcp=116 udp=46 conns=99 names=18
+23:00:59.682 [ 9880] stats: up=11426 B/s down=62023 B/s frames=12471 proto=11946/184/315
+23:00:59.800 [24384] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:00:59.816 [24384] theme: startup dark
+23:00:59.844 [24384] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:01:00.048 [24384] start: mode=pcap adapter=WLAN
+23:01:04.251 [24384] main: click dip=(744,36) id=5
+23:01:04.338 [24384] session: window opened
+23:01:06.002 [ 9880] procmap: tcp=118 udp=46 conns=101 names=19
+23:01:06.548 [24384] history: create start
+23:01:06.670 [24384] history: window opened
+23:01:06.673 [24384] history: filter applied -> [host 121.18.181.18 port 443 or host 172.21.47.27 port 46376] matched=84 stored=1978
+23:01:06.674 [24384] main: history filter <- host 121.18.181.18 port 443 or host 172.21.47.27 port 46376
+23:01:06.675 [24384] session: menu item=0 filter=[host 121.18.181.18 port 443 or host 172.21.47.27 port 46376]
+23:01:09.711 [ 9880] stats: up=520 B/s down=2264 B/s frames=14936 proto=14299/227/383
+23:01:09.879 [24384] stats: up=346 B/s down=1480 B/s frames=2115 proto=2009/42/63
+23:01:15.954 [ 9880] procmap: tcp=120 udp=46 conns=103 names=18
+23:01:16.667 [15084] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:01:16.691 [15084] theme: startup dark
+23:01:16.718 [15084] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:01:16.935 [15084] start: mode=pcap adapter=WLAN
+23:01:19.731 [ 9880] stats: up=4590 B/s down=14982 B/s frames=21881 proto=20958/327/556
+23:01:21.103 [15084] main: click dip=(744,36) id=5
+23:01:21.183 [15084] session: window opened
+23:01:23.343 [15084] history: create start
+23:01:23.444 [15084] history: window opened
+23:01:23.447 [15084] history: filter applied -> [host 172.21.47.27 port 12345 or host 222.200.254.169 port 443] matched=804 stored=1032
+23:01:23.447 [15084] main: history filter <- host 172.21.47.27 port 12345 or host 222.200.254.169 port 443
+23:01:23.448 [15084] session: menu item=0 filter=[host 172.21.47.27 port 12345 or host 222.200.254.169 port 443]
+23:01:25.444 [ 9880] procmap: tcp=116 udp=46 conns=99 names=19
+23:01:26.378 [15084] procmap: tcp=115 udp=46 conns=98 names=19
+23:01:26.422 [15084] history: filter applied -> [tcp] matched=2397 stored=2433
+23:01:26.724 [15084] stats: up=90684 B/s down=69072 B/s frames=2597 proto=2421/45/125
+23:01:31.183 [ 9880] stats: up=571364 B/s down=50471 B/s frames=27081 proto=25976/396/665
+23:01:33.990 [ 9880] procmap: tcp=122 udp=45 conns=104 names=18
+23:01:41.799 [ 9880] stats: up=10908 B/s down=56527 B/s frames=31970 proto=30621/468/822
+23:01:42.691 [ 9880] procmap: tcp=124 udp=45 conns=106 names=18
+23:01:50.995 [ 9880] procmap: tcp=118 udp=45 conns=101 names=18
+23:01:51.818 [ 9880] stats: up=124929 B/s down=887678 B/s frames=37206 proto=35605/517/1017
+23:01:59.484 [ 9880] procmap: tcp=118 udp=46 conns=102 names=18
+23:02:01.856 [ 9880] stats: up=34804 B/s down=1050894 B/s frames=42304 proto=40435/595/1198
+23:02:07.953 [ 9880] procmap: tcp=117 udp=46 conns=101 names=18
+23:02:11.888 [ 9880] stats: up=10510 B/s down=65070 B/s frames=48594 proto=46489/654/1365
+23:02:16.440 [ 9880] procmap: tcp=120 udp=46 conns=103 names=18
+23:18:12.024 [26304] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:18:12.035 [26304] theme: startup dark
+23:18:12.072 [26304] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:18:12.180 [26304] start: mode=pcap adapter=WLAN
+23:18:18.411 [26304] chart: selection 框选 2.0 s · 上行均 5.3 KB/s · 下行均 9.2 KB/s
+23:18:19.002 [26304] main: click dip=(830,36) id=4
+23:18:19.004 [26304] history: create start
+23:18:19.048 [26304] history: window opened
+23:18:20.866 [26304] procmap: tcp=150 udp=46 conns=133 names=18
+23:18:21.335 [26304] history: filter applied -> [tcp] matched=726 stored=828
+23:18:22.117 [26304] stats: up=2253 B/s down=5886 B/s frames=916 proto=746/108/58
+23:18:22.153 [26304] history: filter applied -> [udp] matched=102 stored=848
+23:18:25.127 [26304] main: click dip=(744,36) id=5
+23:18:25.167 [26304] session: window opened
+23:18:29.951 [26304] procmap: tcp=141 udp=46 conns=124 names=18
+23:18:34.040 [23260] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:18:34.252 [23260] theme: startup dark
+23:18:34.268 [23260] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:18:34.375 [23260] start: mode=pcap adapter=WLAN
+23:18:40.450 [23260] chart: selection 框选 2.0 s · 上行均 33.9 KB/s · 下行均 13.6 KB/s
+23:18:41.044 [23260] main: click dip=(830,36) id=4
+23:18:41.046 [23260] history: create start
+23:18:41.093 [23260] history: window opened
+23:18:43.096 [23260] procmap: tcp=125 udp=46 conns=109 names=18
+23:18:43.395 [23260] history: filter applied -> [tcp] matched=685 stored=745
+23:18:44.215 [23260] history: filter applied -> [udp] matched=66 stored=781
+23:18:44.297 [23260] stats: up=6754 B/s down=15535 B/s frames=874 proto=721/70/77
+23:18:47.174 [23260] main: click dip=(744,36) id=5
+23:18:47.217 [23260] session: window opened
+23:18:51.691 [23260] procmap: tcp=124 udp=46 conns=107 names=18
+23:24:44.653 [15848] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:24:44.671 [15848] theme: startup dark
+23:24:44.699 [15848] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:24:44.898 [15848] start: mode=pcap adapter=WLAN
+23:24:51.011 [15848] chart: selection 框选 2.0 s · 上行均 6.4 KB/s · 下行均 1.2 KB/s
+23:24:51.693 [15848] main: click dip=(830,36) id=4
+23:24:51.693 [15848] history: create start
+23:24:51.781 [15848] history: window opened
+23:24:54.003 [15848] history: filter applied -> [tcp] matched=2507 stored=2509
+23:24:54.473 [15848] procmap: tcp=85 udp=46 conns=68 names=18
+23:24:54.720 [15848] stats: up=9171 B/s down=19468 B/s frames=2667 proto=2542/9/99
+23:24:54.826 [15848] history: filter applied -> [udp] matched=2 stored=2549
+23:24:56.743 [15848] history: filter applied -> [dst 172.21.47.27] matched=1871 stored=2764
+23:24:57.837 [15848] main: click dip=(744,36) id=5
+23:24:57.901 [15848] session: window opened
+23:25:02.065 [15848] export pcap: path=C:\Users\allkeyboard\Documents\deepseek-harness\default-workspace\packetlens\packetlens-20261207-232500.pcap frames=2153 skipped=0
+23:29:13.664 [ 3404] init: adapters=8 npcap=yes elevated=no selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:29:13.826 [ 3404] theme: startup dark
+23:29:13.839 [ 3404] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:29:13.930 [ 3404] start: mode=pcap adapter=WLAN
+23:29:22.827 [ 3404] procmap: tcp=95 udp=46 conns=83 names=13
+23:29:24.503 [ 3404] stats: up=171389 B/s down=32875 B/s frames=4457 proto=4289/21/129
+23:29:29.313 [ 3404] chart: selection 框选 2.0 s · 上行均 157.6 KB/s · 下行均 20.2 KB/s
+23:29:31.798 [ 3404] procmap: tcp=90 udp=46 conns=78 names=13
+23:29:32.631 [ 3404] chart: selection 框选 4.0 s · 上行均 216.3 KB/s · 下行均 25.9 KB/s
+23:29:33.478 [ 3404] main: click dip=(1333,33) id=4
+23:29:33.478 [ 3404] history: create start
+23:29:33.588 [ 3404] history: window opened
+23:29:35.205 [ 3404] history: window closed
+23:29:35.898 [ 3404] stats: up=142714 B/s down=5589 B/s frames=8521 proto=8196/65/220
+23:29:36.515 [ 3404] main: click dip=(1209,52) id=5
+23:29:36.553 [ 3404] session: window opened
+23:29:41.123 [ 3404] procmap: tcp=84 udp=46 conns=72 names=13
+23:29:41.433 [ 3404] chart: selection 框选 3.0 s · 上行均 204.5 KB/s · 下行均 25.5 KB/s
+23:29:43.203 [ 3404] chart: selection 框选 18.5 s · 上行均 183.9 KB/s · 下行均 34.8 KB/s
+23:29:47.070 [ 3404] main: click dip=(1312,58) id=-1
+23:29:47.436 [ 3404] main: click dip=(1315,46) id=4
+23:29:47.438 [ 3404] history: create start
+23:29:47.479 [ 3404] history: window opened
+23:29:48.547 [ 3404] history: window closed
+23:29:49.710 [ 3404] stats: up=1307 B/s down=709 B/s frames=14289 proto=13678/104/415
+23:29:49.829 [ 3404] chart: selection 框选 1.0 s · 上行均 19.6 KB/s · 下行均 3.8 KB/s
+23:29:50.092 [ 3404] procmap: tcp=82 udp=46 conns=70 names=13
+23:29:51.343 [ 3404] main: click dip=(1340,40) id=4
+23:29:51.344 [ 3404] history: create start
+23:29:51.390 [ 3404] history: window opened
+23:29:53.202 [ 3404] history: window closed
+23:29:54.049 [ 3404] main: click dip=(1326,37) id=4
+23:29:54.049 [ 3404] history: create start
+23:29:54.093 [ 3404] history: window opened
+23:29:55.656 [ 3404] history: filter applied -> [tcp] matched=15801 stored=15881
+23:29:59.328 [ 3404] procmap: tcp=86 udp=46 conns=74 names=13
+23:30:01.062 [ 3404] stats: up=180525 B/s down=24661 B/s frames=18514 proto=17704/157/550
+23:30:08.765 [ 3404] procmap: tcp=85 udp=46 conns=73 names=13
+23:30:11.063 [ 3404] stats: up=80093 B/s down=2625474 B/s frames=25444 proto=24457/202/679
+23:30:17.588 [ 3404] procmap: tcp=86 udp=46 conns=74 names=13
+23:30:21.108 [ 3404] stats: up=344454 B/s down=43115 B/s frames=31247 proto=30144/213/777
+23:30:26.322 [ 3404] procmap: tcp=84 udp=46 conns=72 names=13
+23:30:29.395 [ 3404] history: window closed
+23:30:30.144 [ 3404] stop
+23:30:35.784 [ 9860] init: adapters=8 npcap=yes elevated=yes selected=WLAN device=\Device\NPF_{6C22EAC8-291F-427D-BC5C-CA77F5024324}
+23:30:35.969 [ 9860] theme: startup dark
+23:30:35.986 [ 9860] window: dpi=144 clientPx=1830x1200 screenPx=2560x1600
+23:30:36.083 [ 9860] start: mode=pcap adapter=WLAN
+23:30:38.943 [ 9860] main: click dip=(1049,38) id=10
+23:30:38.945 [ 9860] theme: switched to light
+23:30:40.300 [ 9860] main: click dip=(1049,38) id=10
+23:30:40.301 [ 9860] theme: switched to dark
+23:30:41.388 [ 9860] main: click dip=(1049,38) id=10
+23:30:41.389 [ 9860] theme: switched to light
+23:30:42.293 [ 9860] main: click dip=(1049,38) id=10
+23:30:42.295 [ 9860] theme: switched to dark
+23:30:42.970 [ 9860] main: click dip=(180,85) id=8
+23:30:44.274 [ 9860] main: click dip=(185,88) id=8
+23:30:44.862 [ 9860] procmap: tcp=87 udp=44 conns=73 names=248
+23:30:46.688 [ 9860] main: click dip=(1469,38) id=2
+23:30:47.138 [ 9860] main: click dip=(1454,30) id=2
+23:30:47.514 [ 9860] stats: up=248088 B/s down=42634 B/s frames=5248 proto=4935/62/216
+23:30:49.146 [ 9860] main: click dip=(1308,37) id=4
+23:30:49.146 [ 9860] history: create start
+23:30:49.201 [ 9860] history: window opened
+23:30:51.997 [ 9860] history: filter applied -> [tcp] matched=5071 stored=5133
+23:30:52.651 [ 9860] history: filter applied -> [tcp] matched=5071 stored=5133
+23:30:53.525 [ 9860] history: filter applied -> [src 172.21.47.27] matched=2774 stored=5408
+23:30:53.929 [ 9860] procmap: tcp=94 udp=46 conns=82 names=248
+23:30:54.102 [ 9860] history: filter applied -> [dst 121.194.11.72] matched=18 stored=5694
+23:30:54.763 [ 9860] history: filter applied -> [dst 121.194.11.72] matched=18 stored=5701
+23:30:56.127 [ 9860] history: filter applied -> [src 172.21.47.27] matched=2855 stored=5750
+23:30:56.705 [ 9860] history: filter applied -> [dst 121.194.11.72] matched=18 stored=5779
+23:30:57.304 [ 9860] history: filter applied -> [src 172.21.47.27] matched=2872 stored=5788
+23:30:57.517 [ 9860] stats: up=843 B/s down=12172 B/s frames=6185 proto=5722/101/321
+23:30:59.922 [ 9860] history: filter applied -> [tcp] matched=7380 stored=7460
+23:31:03.302 [ 9860] procmap: tcp=89 udp=46 conns=77 names=248
+23:31:07.943 [ 9860] history: filter applied -> [host 172.67.182.238] matched=8520 stored=9132
+23:31:07.944 [ 9860] history: row menu item=1
+23:31:08.672 [ 9860] stats: up=198379 B/s down=29447 B/s frames=10486 proto=9838/136/448
+23:31:09.051 [ 9860] history: window closed
+23:31:09.507 [ 9860] main: click dip=(1250,30) id=5
+23:31:09.553 [ 9860] session: window opened
+23:31:12.062 [ 9860] procmap: tcp=83 udp=46 conns=71 names=248
+23:31:20.288 [ 9860] stats: up=140777 B/s down=96901 B/s frames=14423 proto=13596/159/602
+23:31:20.619 [ 9860] procmap: tcp=79 udp=46 conns=67 names=248
+23:31:20.964 [ 9860] history: create start
+23:31:20.999 [ 9860] history: filter applied -> [host 172.67.182.238] matched=13115 stored=13796
+23:31:21.020 [ 9860] history: window opened
+23:31:21.020 [ 9860] history: filter applied -> [host 172.21.47.27] matched=13796 stored=13796
+23:31:21.021 [ 9860] main: history filter <- host 172.21.47.27
+23:31:21.021 [ 9860] session: menu item=1 filter=[host 172.21.47.27]
+23:31:22.766 [ 9860] history: filter applied -> [host 172.21.47.27] matched=14420 stored=14420
+23:31:29.333 [ 9860] procmap: tcp=75 udp=46 conns=63 names=248
+23:31:29.524 [ 9860] history: window closed
+23:31:30.329 [ 9860] stats: up=648 B/s down=5969 B/s frames=15505 proto=14588/165/684
+23:31:32.882 [ 9860] main: click dip=(1316,30) id=4
+23:31:32.884 [ 9860] history: create start
+23:31:32.912 [ 9860] history: filter applied -> [host 172.21.47.27] matched=14844 stored=14844
+23:31:32.933 [ 9860] history: window opened
+23:31:35.963 [ 9860] export pcap: path=C:\Users\allkeyboard\Desktop\packetlens-20261207-233133.pcap frames=15404 skipped=0
+23:31:37.091 [ 9860] history: window closed
+23:31:37.791 [ 9860] procmap: tcp=72 udp=46 conns=60 names=248
+23:31:40.363 [ 9860] stats: up=3901 B/s down=1717 B/s frames=18252 proto=17259/174/743
+23:31:46.810 [ 9860] procmap: tcp=75 udp=46 conns=63 names=248
+23:31:50.372 [ 9860] stats: up=9158 B/s down=25703 B/s frames=20176 proto=19048/206/837
+23:31:55.275 [ 9860] procmap: tcp=79 udp=46 conns=67 names=248
+23:32:00.405 [ 9860] stats: up=187096 B/s down=103365 B/s frames=23842 proto=22558/265/926
+23:32:04.257 [ 9860] procmap: tcp=88 udp=46 conns=76 names=248
+23:32:10.419 [ 9860] stats: up=2516 B/s down=22534 B/s frames=27612 proto=26128/313/1070
+23:32:13.056 [ 9860] procmap: tcp=87 udp=46 conns=75 names=248
+23:32:18.032 [ 9860] chart: selection 框选 22.0 s · 上行均 53.8 KB/s · 下行均 32.4 KB/s
+23:32:21.340 [ 9860] stats: up=184446 B/s down=39983 B/s frames=31110 proto=29402/364/1226
+23:32:21.959 [ 9860] procmap: tcp=88 udp=46 conns=76 names=248
+23:32:30.595 [ 9860] procmap: tcp=93 udp=46 conns=81 names=250
+23:32:31.369 [ 9860] stats: up=62952 B/s down=13727 B/s frames=35531 proto=33640/410/1343
+23:32:39.710 [ 9860] procmap: tcp=86 udp=46 conns=74 names=250
+23:32:41.376 [ 9860] stats: up=1035 B/s down=6767 B/s frames=36856 proto=34849/416/1446
+23:32:48.630 [ 9860] procmap: tcp=85 udp=44 conns=71 names=250
+23:32:51.378 [ 9860] stats: up=203000 B/s down=42382 B/s frames=40510 proto=38356/451/1553
+23:32:57.632 [ 9860] procmap: tcp=83 udp=44 conns=69 names=250
+23:33:01.398 [ 9860] stats: up=10714 B/s down=45847 B/s frames=42465 proto=40125/484/1691
+23:33:06.336 [ 9860] procmap: tcp=88 udp=44 conns=74 names=248
+23:33:07.954 [ 9860] chart: selection 框选 4.5 s · 上行均 58.5 KB/s · 下行均 243.3 KB/s
+23:33:12.528 [ 9860] stats: up=156791 B/s down=25865 B/s frames=47216 proto=44680/526/1839
+23:33:14.686 [ 9860] main: click dip=(1174,30) id=6
+23:33:15.775 [ 9860] procmap: tcp=89 udp=44 conns=75 names=247
+23:33:17.754 [ 9860] stop
+23:33:17.754 [ 9860] file: loading packetlens-20261207-233133.pcap (6898436 bytes)
+23:33:17.847 [ 9860] file: packets=15404 bytes=6651948 tcp=15294 udp=110 other=0 span=58.751s sessions=0
+23:33:21.390 [ 9860] main: click dip=(857,555) id=-1
+23:33:26.712 [ 9860] main: click dip=(45,138) id=14
+23:33:27.956 [ 9860] main: click dip=(42,136) id=14
+23:33:28.700 [ 9860] main: click dip=(306,138) id=-1
+23:33:29.751 [ 9860] main: click dip=(332,131) id=-1
+23:33:30.251 [ 9860] main: click dip=(202,134) id=-1
+23:33:30.636 [ 9860] main: click dip=(119,133) id=-1
+23:33:30.870 [ 9860] main: click dip=(64,134) id=-1
+23:33:31.221 [ 9860] main: click dip=(79,135) id=-1
+23:33:31.661 [ 9860] main: click dip=(58,135) id=14
+23:33:32.606 [ 9860] main: click dip=(1314,26) id=4
+23:33:32.606 [ 9860] history: create start
+23:33:32.636 [ 9860] history: filter applied -> [host 172.21.47.27] matched=20 stored=20
+23:33:32.656 [ 9860] history: window opened
+23:33:38.802 [ 9860] history: filter applied -> [] matched=20 stored=20
+23:33:40.376 [ 9860] main: click dip=(48,140) id=14
+23:33:41.235 [ 9860] main: click dip=(48,140) id=14
+23:33:42.067 [ 9860] main: click dip=(48,140) id=14
+23:33:46.221 [ 9860] main: click dip=(1250,137) id=-1
+23:34:00.818 [ 9860] history: filter applied -> [host 172.67.182.238 port 443 host 172.21.47.27 port 11944] matched=14700 stored=15404
+23:34:00.818 [ 9860] history: row menu item=0
+23:34:06.949 [ 9860] history: filter applied -> [tcp] matched=15294 stored=15404
+23:34:11.399 [ 9860] history: window closed
+23:34:13.884 [ 9860] main: click dip=(1016,210) id=-1
+23:34:14.251 [ 9860] main: click dip=(961,188) id=-1
+23:34:14.552 [ 9860] main: click dip=(921,232) id=-1
+23:34:14.902 [ 9860] main: click dip=(534,226) id=-1
+23:34:15.220 [ 9860] main: click dip=(634,226) id=-1
+23:34:15.519 [ 9860] main: click dip=(509,218) id=-1
+23:34:15.804 [ 9860] main: click dip=(383,225) id=-1
+23:34:16.071 [ 9860] main: click dip=(318,222) id=-1
+23:34:16.355 [ 9860] main: click dip=(182,222) id=-1
+23:34:16.588 [ 9860] main: click dip=(72,222) id=-1
+23:34:20.386 [ 9860] stop
